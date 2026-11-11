@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Heritage, Mission & Manufacturing Excellence | FORMCRETE</title>
+  <meta name="description" content="Discover the FORMCRETE story. Founded in 2008, we are an industry-leading concrete block and masonry manufacturer engineered for civil, commercial, and residential developments.">
+  <!-- Google Fonts: Manrope & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Pre-paint Theme & RTL Init (Prevents FOUC) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('formcrete_theme');
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        var d = localStorage.getItem('formcrete_dir');
+        if (d === 'rtl') document.documentElement.setAttribute('dir', 'rtl');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-about">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" role="region" aria-label="Company Announcement and Direct Contact">
+    <div class="container announcement-bar__inner">
+      <div class="announcement-bar__tagline">
+        <i class="bi bi-bricks" aria-hidden="true"></i>
+        <span>Reliable Concrete Solutions for Every Build.</span>
+      </div>
+      <div class="announcement-bar__contacts">
+        <a href="tel:+10000000000" class="announcement-bar__item" title="Editable Phone Placeholder">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          <span>+1 (000) 000-0000</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <a href="mailto:enquiries@formcrete.example" class="announcement-bar__item" title="Editable Email Placeholder">
+          <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          <span>enquiries@formcrete.example</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <span class="announcement-bar__item" title="Editable Operating Location">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <span>Industrial Manufacturing Zone</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL HEADER & NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+        <div class="brand-logo__mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="brand-logo__text">
+          <span class="brand-logo__name">FORMCRETE</span>
+          <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation (Visible above 1024px) -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="desktop-nav__list">
+          <li><a href="index.html" class="desktop-nav__link">Home</a></li>
+          <li><a href="home-2.html" class="desktop-nav__link">Home 2</a></li>
+          <li><a href="about.html" class="desktop-nav__link is-active" aria-current="page">About</a></li>
+          <li><a href="products.html" class="desktop-nav__link">Products</a></li>
+          <li><a href="bulk-pricing.html" class="desktop-nav__link">Bulk Pricing</a></li>
+          <li><a href="contact.html" class="desktop-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- RTL Toggle Button (Right-Left Arrow Only) -->
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="rtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+
+        <!-- Theme Toggle Button (Light/Dark) -->
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+
+        <div class="header-cta">
+          <a href="bulk-pricing.html" class="btn btn--primary">
+            <span>Request a Quote</span>
+            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Hamburger Toggle Button (360px to 1024px) -->
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation Drawer" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer__header">
+        <a href="index.html" class="brand-logo">
+          <div class="brand-logo__mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="brand-logo__text">
+            <span class="brand-logo__name">FORMCRETE</span>
+            <span class="brand-logo__sub">Concrete Manufacturing</span>
+          </div>
+        </a>
+        <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Close navigation menu">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="mobile-drawer__util-bar">
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+        <ul class="mobile-drawer__list">
+          <li><a href="index.html" class="mobile-drawer__link"><span>Home</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="home-2.html" class="mobile-drawer__link"><span>Home 2</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="about.html" class="mobile-drawer__link is-active" aria-current="page"><span>About</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="products.html" class="mobile-drawer__link"><span>Products</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="bulk-pricing.html" class="mobile-drawer__link"><span>Bulk Pricing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="contact.html" class="mobile-drawer__link"><span>Contact</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-drawer__footer">
+      <a href="bulk-pricing.html" class="btn btn--primary mobile-drawer__Footer-btn">
+        <span>Request a Quote</span>
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </a>
+      <div class="mobile-drawer__meta">
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i> +1 (000) 000-0000 [Editable]</span>
+        <span><i class="bi bi-envelope-fill" aria-hidden="true"></i> enquiries@formcrete.example</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- SECTION 01 — ABOUT HERO (CENTER-ALIGNED WITH DEDICATED INDUSTRIAL BACKGROUND) -->
+    <section class="page-hero page-hero--about" aria-labelledby="about-hero-heading">
+      <div class="container page-hero__container">
+        <div class="page-hero__content reveal">
+          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+            <span class="current" aria-current="page">About Us</span>
+          </nav>
+          <div class="page-hero__eyebrow">
+            <span class="hero-home2__slashes" aria-hidden="true"><span></span><span></span></span>
+            <span>Founded On Engineering Excellence</span>
+          </div>
+          <h1 id="about-hero-heading" class="page-hero__title">Precision Masonry. Engineered For Generations.</h1>
+          <p class="page-hero__lead">
+            Established in 2008, FormCrete manufactures high-compressive-strength hollow blocks, solid masonry units, cement bricks, and interlocking vehicular pavers backed by automated vibro-compaction and rigid batch testing standards.
+          </p>
+          <div class="btn-group">
+            <a href="#company-heritage" class="btn btn--primary">
+              <span>Explore Our Story</span>
+              <i class="bi bi-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a href="#quality-standards" class="btn btn--outline-light">
+              <span>Plant Credentials &amp; Standards</span>
+              <i class="bi bi-shield-check" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — PLANT CAPACITY & OPERATIONAL STATS -->
+    <section class="about-stats-banner" aria-label="Key Plant Metrics and Operational Capacity">
+      <div class="container">
+        <div class="about-stats-grid reveal">
+          <div class="about-stat-item">
+            <span class="about-stat-number">45,000+</span>
+            <span class="about-stat-label">Daily Block Production</span>
+            <span class="about-stat-sub">Automated High-Capacity Run</span>
+          </div>
+          <div class="about-stat-item">
+            <span class="about-stat-number">18+</span>
+            <span class="about-stat-label">Years of Plant Heritage</span>
+            <span class="about-stat-sub">Continuously Operating Since 2008</span>
+          </div>
+          <div class="about-stat-item">
+            <span class="about-stat-number">12 Acres</span>
+            <span class="about-stat-label">Manufacturing Campus</span>
+            <span class="about-stat-sub">Batching Plant &amp; Storage Yard</span>
+          </div>
+          <div class="about-stat-item">
+            <span class="about-stat-number">250+</span>
+            <span class="about-stat-label">Enterprise Contractors</span>
+            <span class="about-stat-sub">Active Regional Civil Partners</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — WHEN STARTED & COMPANY HERITAGE -->
+    <section class="section section--white" id="company-heritage" aria-labelledby="heritage-heading">
+      <div class="container">
+        <div class="about-heritage-grid reveal">
+          <div>
+            <span class="eyebrow">Company Foundation &amp; Roots</span>
+            <h2 id="heritage-heading" style="margin-bottom: 1.15rem;">Building Strength Since 2008.</h2>
+            <p class="text-muted" style="margin-bottom: 1.5rem; font-size: 1.02rem; line-height: 1.65;">
+              FormCrete was founded to replace inconsistent manual masonry with dimensionally precise, machine-moulded concrete units engineered to withstand demanding structural loads.
+            </p>
+
+            <div class="heritage-highlights-grid">
+              <div class="heritage-highlight-item">
+                <div class="heritage-highlight-icon">
+                  <i class="bi bi-cpu" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4>Automated Plant Precision</h4>
+                  <p>High-frequency vibro-compaction and climate-controlled curing deliver uniform strength and sharp arris edges.</p>
+                </div>
+              </div>
+
+              <div class="heritage-highlight-item">
+                <div class="heritage-highlight-icon">
+                  <i class="bi bi-shield-check" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4>Certified Aggregate Batching</h4>
+                  <p>Every aggregate lot is screened for gradation and moisture ratio, meeting ASTM C90 and IS 2185 benchmarks.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-heritage-media">
+            <img
+              src="assets/images/contact/facility-production-line.jpg"
+              alt="Automated concrete block production line inside FORMCRETE manufacturing plant"
+              width="640"
+              height="440"
+            >
+            <div class="about-heritage-badge">
+              <strong>18+</strong>
+              <span>Years of Concrete Innovation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Stage Evolution Timeline -->
+        <div class="timeline-section reveal">
+          <div class="section-header-split" style="margin-bottom: 2rem;">
+            <div class="section-header-split__left">
+              <span class="eyebrow">Milestones of Progress</span>
+              <h2>How We Evolved Our Manufacturing.</h2>
+            </div>
+            <p class="text-muted">Key turning points in our eighteen-year trajectory toward automated concrete technology.</p>
+          </div>
+
+          <div class="timeline-track">
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <span class="timeline-year">2008</span>
+              <h4 class="timeline-title">Foundation &amp; First Press</h4>
+              <p class="timeline-desc">Commissioned our inaugural hydraulic press facility producing solid masonry blocks for regional housing contractors.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <span class="timeline-year">2014</span>
+              <h4 class="timeline-title">Automated Steam Curing</h4>
+              <p class="timeline-desc">Engineered closed-chamber steam curing rooms to eliminate climate variance and accelerate 28-day hydration strength.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <span class="timeline-year">2019</span>
+              <h4 class="timeline-title">German Vibro-Moulds</h4>
+              <p class="timeline-desc">Introduced precision multi-core moulds, launching our heavyweight interlocking vehicular paver and acoustic hollow block product lines.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <span class="timeline-year">2023</span>
+              <h4 class="timeline-title">Digital Plant Telemetry</h4>
+              <p class="timeline-desc">Integrated real-time aggregate moisture sensors and automated robotic strapping, achieving ±1.5mm dimensional precision across all runs.</p>
+            </div>
+            <div class="timeline-item is-active">
+              <div class="timeline-node"></div>
+              <span class="timeline-year">2026</span>
+              <h4 class="timeline-title">Infrastructure Partner</h4>
+              <p class="timeline-desc">Surpassed 250+ enterprise contractor partnerships, supplying high-mass structural envelopes and port logistics hardscapes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — MISSION, VISION & CORE VALUES -->
+    <section class="section section--offwhite concrete-grid-bg" aria-labelledby="mission-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Strategic Commitments</span>
+            <h2 id="mission-heading">Our Purpose, Vision &amp; Guiding Principles.</h2>
+          </div>
+          <p class="text-muted">
+            The fundamental standards that drive our daily plant operations, engineer-contractor partnerships, and sustainable material sourcing.
+          </p>
+        </div>
+
+        <div class="pillars-matrix reveal">
+          <!-- Mission Card -->
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <i class="bi bi-bullseye"></i>
+            </div>
+            <h3 class="pillar-card__title">Our Mission</h3>
+            <p class="pillar-card__desc">
+              To engineer and supply high-performance concrete masonry solutions that optimize construction efficiency, guarantee structural integrity, and provide builders with dependable delivery schedules.
+            </p>
+            <ul class="pillar-card__list">
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Delivering consistent compressive strength per cubic millimetre.</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Mitigating site delays through high-tonnage yard inventory.</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Supplying transparent, specification-grade quotation proposals.</li>
+            </ul>
+          </article>
+
+          <!-- Vision Card (Featured Dark Architectural Style) -->
+          <article class="pillar-card pillar-card--featured">
+            <div class="pillar-card__icon" style="background-color: rgba(239, 117, 27, 0.2); border-color: var(--construction-orange);" aria-hidden="true">
+              <i class="bi bi-compass"></i>
+            </div>
+            <h3 class="pillar-card__title">Our Vision</h3>
+            <p class="pillar-card__desc">
+              To set the regional benchmark for industrial masonry technology, pioneering lower-carbon binder formulations and automated site delivery across next-generation civil developments.
+            </p>
+            <ul class="pillar-card__list">
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Accelerating the transition to low-embodied-carbon aggregates.</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Expanding robotic handling for zero-damage transport.</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Becoming the preferred partner for complex high-rise masonry.</li>
+            </ul>
+          </article>
+
+          <!-- Core Values Card -->
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <i class="bi bi-award"></i>
+            </div>
+            <h3 class="pillar-card__title">Core Values</h3>
+            <p class="pillar-card__desc">
+              Every block produced at FormCrete carries our reputation for uncompromising arris uniformity, material purity, and honest commercial support.
+            </p>
+            <ul class="pillar-card__list">
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> <strong>Integrity:</strong> Rigorous batch test reporting on every lot.</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> <strong>Precision:</strong> Laser-calibrated mould tooling within ±1.5mm.</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> <strong>Reliability:</strong> Direct factory logistics with planned site dispatches.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 — UNIQUE MANUFACTURING ENGINEERING (WHAT SETS US APART) -->
+    <section class="section section--slate" aria-labelledby="unique-heading">
+      <div class="container">
+        <div class="section-header-split reveal" style="border-bottom-color: rgba(255,255,255,0.18);">
+          <div class="section-header-split__left">
+            <span class="eyebrow eyebrow--light">Unique Engineering Advantage</span>
+            <h2 id="unique-heading">Why FormCrete Outperforms Standard Blocks.</h2>
+          </div>
+          <p class="text-muted" style="color: #9cb2c6;">
+            Four proprietary manufacturing capabilities that guarantee superior compressive load ratings, lower water absorption, and clean architectural finishes.
+          </p>
+        </div>
+
+        <div class="unique-features-grid reveal">
+          <div class="unique-card">
+            <span class="unique-card__num">ENGINEERING // 01</span>
+            <h3 class="unique-card__title">Closed-Loop Moisture Telemetry</h3>
+            <p class="unique-card__desc">
+              Ultrasonic telemetry monitors sand and aggregate moisture inside the mixer in real-time, automatically micro-adjusting water-cement ratios to prevent batch inconsistency.
+            </p>
+            <span class="unique-card__badge"><i class="bi bi-cpu" aria-hidden="true"></i> Automated Micro-Batching</span>
+          </div>
+
+          <div class="unique-card">
+            <span class="unique-card__num">ENGINEERING // 02</span>
+            <h3 class="unique-card__title">High-Frequency Vibro-Compaction</h3>
+            <p class="unique-card__desc">
+              Our hydraulic press units apply 4,500 RPM directional vibration, dislodging internal micro-voids to deliver a dense concrete matrix with sharp, chip-resistant arrises.
+            </p>
+            <span class="unique-card__badge"><i class="bi bi-bounding-box" aria-hidden="true"></i> Dense Structural Matrix</span>
+          </div>
+
+          <div class="unique-card">
+            <span class="unique-card__num">ENGINEERING // 03</span>
+            <h3 class="unique-card__title">Climate-Controlled Curing Chambers</h3>
+            <p class="unique-card__desc">
+              Instead of open-air drying subject to heat and wind crack risk, our blocks undergo sealed steam hydration, locking in optimal 28-day strength curves within 72 hours.
+            </p>
+            <span class="unique-card__badge"><i class="bi bi-thermometer-half" aria-hidden="true"></i> Sealed Steam Hydration</span>
+          </div>
+
+          <div class="unique-card">
+            <span class="unique-card__num">ENGINEERING // 04</span>
+            <h3 class="unique-card__title">Strapped Palletized Dispatch</h3>
+            <p class="unique-card__desc">
+              Finished units are cubed, strapped with corner edge guards, and palletized for zero-breakage crane offloading directly onto floor slabs at active construction sites.
+            </p>
+            <span class="unique-card__badge"><i class="bi bi-box-seam" aria-hidden="true"></i> Zero-Breakage Pallets</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — CERTIFICATIONS & TESTING STANDARDS -->
+    <section class="section section--white" id="quality-standards" aria-labelledby="standards-heading">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow"><i class="bi bi-shield-check" aria-hidden="true"></i> Certified Structural Benchmarks</span>
+            <h2 id="standards-heading">Tested To Recognized Industry Benchmarks.</h2>
+          </div>
+          <p class="section-header-split__desc">
+            All FORMCRETE masonry products undergo rigorous on-site compression, density, and absorption verification in our laboratory before yard clearance.
+          </p>
+        </div>
+
+        <!-- 4 High-Impact Accreditation Cards -->
+        <div class="cert-grid-pro reveal">
+          <!-- 01. ASTM C90 -->
+          <article class="cert-card-pro">
+            <div class="cert-card-pro__head">
+              <span class="cert-code-pill">ASTM C90-16</span>
+              <span class="cert-status-pill"><span class="pulse-dot-sm"></span> Certified</span>
+            </div>
+            <div class="cert-card-pro__rating">
+              <div>
+                <span class="cert-metric-num">&ge; 13.1</span>
+                <span class="cert-metric-unit">MPa Net Compressive Load</span>
+              </div>
+              <div class="cert-stamp-icon" aria-hidden="true">
+                <i class="bi bi-shield-fill-check"></i>
+              </div>
+            </div>
+            <h3 class="cert-card-pro__title">ASTM C90 Standard</h3>
+            <p class="cert-card-pro__desc">
+              Compliant for load-bearing hollow concrete units deployed in framed high-rise buildings and structural envelopes.
+            </p>
+            <div class="cert-card-pro__ledger">
+              <div class="cert-ledger-row">
+                <span>Application:</span>
+                <strong>Load-Bearing Envelopes</strong>
+              </div>
+              <div class="cert-ledger-row">
+                <span>Test Cycle:</span>
+                <strong>Every 5,000 Units</strong>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. IS 2185 -->
+          <article class="cert-card-pro">
+            <div class="cert-card-pro__head">
+              <span class="cert-code-pill">IS 2185 (Part 1 &amp; 2)</span>
+              <span class="cert-status-pill"><span class="pulse-dot-sm"></span> Verified</span>
+            </div>
+            <div class="cert-card-pro__rating">
+              <div>
+                <span class="cert-metric-num">&plusmn; 1.5</span>
+                <span class="cert-metric-unit">mm Mould Dimension Key</span>
+              </div>
+              <div class="cert-stamp-icon" aria-hidden="true">
+                <i class="bi bi-award-fill"></i>
+              </div>
+            </div>
+            <h3 class="cert-card-pro__title">IS 2185 Specification</h3>
+            <p class="cert-card-pro__desc">
+              Verified for block density, squareness, and minimal drying shrinkage across hollow and dense concrete masonry units.
+            </p>
+            <div class="cert-card-pro__ledger">
+              <div class="cert-ledger-row">
+                <span>Application:</span>
+                <strong>Solid &amp; Hollow Masonry</strong>
+              </div>
+              <div class="cert-ledger-row">
+                <span>Test Cycle:</span>
+                <strong>Per Production Shift</strong>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. ISO 9001:2015 -->
+          <article class="cert-card-pro">
+            <div class="cert-card-pro__head">
+              <span class="cert-code-pill">ISO 9001:2015</span>
+              <span class="cert-status-pill"><span class="pulse-dot-sm"></span> Registered</span>
+            </div>
+            <div class="cert-card-pro__rating">
+              <div>
+                <span class="cert-metric-num">QMS</span>
+                <span class="cert-metric-unit">Plant Quality Protocol</span>
+              </div>
+              <div class="cert-stamp-icon" aria-hidden="true">
+                <i class="bi bi-gear-wide-connected"></i>
+              </div>
+            </div>
+            <h3 class="cert-card-pro__title">ISO 9001:2015 Certified</h3>
+            <p class="cert-card-pro__desc">
+              Standardized plant operations governing aggregate screening, automatic mix ratios, steam curing, and dispatch audits.
+            </p>
+            <div class="cert-card-pro__ledger">
+              <div class="cert-ledger-row">
+                <span>Application:</span>
+                <strong>Campus Manufacturing</strong>
+              </div>
+              <div class="cert-ledger-row">
+                <span>Test Cycle:</span>
+                <strong>Annual External Audit</strong>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. Batch Test Certificates -->
+          <article class="cert-card-pro">
+            <div class="cert-card-pro__head">
+              <span class="cert-code-pill">LOT REPORT</span>
+              <span class="cert-status-pill"><span class="pulse-dot-sm"></span> Available</span>
+            </div>
+            <div class="cert-card-pro__rating">
+              <div>
+                <span class="cert-metric-num">&lt; 6%</span>
+                <span class="cert-metric-unit">Max Water Absorption</span>
+              </div>
+              <div class="cert-stamp-icon" aria-hidden="true">
+                <i class="bi bi-file-earmark-bar-graph-fill"></i>
+              </div>
+            </div>
+            <h3 class="cert-card-pro__title">Batch Test Certificates</h3>
+            <p class="cert-card-pro__desc">
+              Third-party laboratory crushing reports and moisture absorption data issued with every commercial consignment.
+            </p>
+            <div class="cert-card-pro__ledger">
+              <div class="cert-ledger-row">
+                <span>Application:</span>
+                <strong>Tender &amp; Civic Approvals</strong>
+              </div>
+              <div class="cert-ledger-row">
+                <span>Test Cycle:</span>
+                <strong>Delivered with Manifest</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Integrated On-Site Quality Testing Laboratory Banner -->
+        <div class="lab-capability-banner reveal">
+          <div class="lab-capability__visual">
+            <img
+              src="assets/images/home/home2-quality-lab-inspection.jpg"
+              alt="Concrete block specimens on steel laboratory inspection table with calipers and measurement gauges"
+              loading="lazy"
+              width="580"
+              height="380"
+            >
+            <div class="lab-capability__badge">
+              <span class="pulse-dot"></span>
+              <span>On-Site Compression Lab // Active Inspection Bay</span>
+            </div>
+          </div>
+
+          <div class="lab-capability__content">
+            <div>
+              <span class="eyebrow"><i class="bi bi-patch-check" aria-hidden="true"></i> Dedicated Facility Testing</span>
+              <h3>Physical Verification Before Pallet Dispatch.</h3>
+              <p>
+                Every cured lot undergoes calibrated caliper checks and compressive strength testing so masons and contractors receive uniform, dimensionally stable masonry units on site.
+              </p>
+            </div>
+
+            <div class="lab-capability__grid">
+              <div class="lab-capability__item">
+                <i class="bi bi-speedometer2" aria-hidden="true"></i>
+                <div>
+                  <strong>2,000 kN Hydraulic Press</strong>
+                  <span>Calibrated crushing tests for net area compressive strength</span>
+                </div>
+              </div>
+              <div class="lab-capability__item">
+                <i class="bi bi-rulers" aria-hidden="true"></i>
+                <div>
+                  <strong>Digital Vernier Calipers</strong>
+                  <span>Dimensional squareness and shell thickness tolerance checks</span>
+                </div>
+              </div>
+              <div class="lab-capability__item">
+                <i class="bi bi-droplet-half" aria-hidden="true"></i>
+                <div>
+                  <strong>Moisture Desiccator</strong>
+                  <span>24-hour water absorption and capillary moisture movement testing</span>
+                </div>
+              </div>
+              <div class="lab-capability__item">
+                <i class="bi bi-file-earmark-check" aria-hidden="true"></i>
+                <div>
+                  <strong>Signed Test Certificates</strong>
+                  <span>Official batch quality documentation issued with every truckload</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lab-capability__actions">
+              <a href="products.html" class="btn btn--primary btn--sm">
+                <span>View Product Catalogue</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="btn btn--outline-dark btn--sm">
+                <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+                <span>Request Sample Test Report</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — CALL TO ACTION (FACILITY VISIT & QUOTE) -->
+    <section class="section about-cta-section concrete-grid-bg" aria-labelledby="about-cta-heading">
+      <div class="container">
+        <div class="about-cta-card reveal">
+          <!-- Left Column: Copy & Value Proposition -->
+          <div class="about-cta-card__content">
+            <div>
+              <div class="about-cta-card__badge">
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+                <span>Direct Factory Procurement // Live Yard Dispatch</span>
+              </div>
+              
+              <h2 id="about-cta-heading" class="about-cta-card__title">
+                Experience FormCrete Quality In Person.
+              </h2>
+              
+              <p class="about-cta-card__lead">
+                Schedule a dedicated facility visit to inspect our automated moulding lines, sample our high-density masonry stock, or connect with our commercial dispatch desk for specification guidance and bulk project supply.
+              </p>
+
+              <!-- Highlights Row -->
+              <div class="about-cta-perks">
+                <div class="about-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Plant &amp; Testing Bay Access</strong>
+                    <span>Inspect raw batching, block press lines &amp; compression test laboratory</span>
+                  </div>
+                </div>
+                <div class="about-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Pallet Lot Verification</strong>
+                    <span>Verify sharp clean edges, shell tolerances &amp; cured warehouse stock</span>
+                  </div>
+                </div>
+                <div class="about-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Commercial Fleet Logistics</strong>
+                    <span>Organized crane offloading schedules for housing, civic &amp; industrial sites</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="about-cta-actions">
+              <a href="bulk-pricing.html" class="btn btn--primary">
+                <span>Request Bulk Pricing</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="btn btn--outline-light">
+                <i class="bi bi-calendar2-check" aria-hidden="true"></i>
+                <span>Schedule Facility Visit</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual Facility Showcase Card -->
+          <div class="about-cta-card__visual">
+            <div class="about-cta-media-frame">
+              <img
+                src="assets/images/contact/facility-production-line.jpg"
+                alt="FormCrete automated concrete block production facility and curing plant"
+                loading="lazy"
+                width="620"
+                height="440"
+              >
+              <div class="about-cta-media-badge">
+                <span class="pulse-dot"></span>
+                <span>12-Acre Manufacturing Campus // Active Production</span>
+              </div>
+            </div>
+
+            <!-- Quick Facility Details Ledger Strip -->
+            <div class="about-cta-specs-strip">
+              <div class="about-cta-spec-box">
+                <span class="about-cta-spec-label">Daily Capacity</span>
+                <strong class="about-cta-spec-val">45,000+ Units</strong>
+              </div>
+              <div class="about-cta-spec-box">
+                <span class="about-cta-spec-label">Dispatch Desk</span>
+                <strong class="about-cta-spec-val">Mon – Sat // 7 AM – 6:30 PM</strong>
+              </div>
+              <div class="about-cta-spec-box">
+                <span class="about-cta-spec-label">Quality Assured</span>
+                <strong class="about-cta-spec-val">ASTM C90 &amp; IS 2185</strong>
+              </div>
+            </div>
+
+            <!-- Location & Contact Footer Strip -->
+            <div class="about-cta-info-bar">
+              <div class="about-cta-info-item">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                <span>Industrial Manufacturing Zone, Sector 4</span>
+              </div>
+              <div class="about-cta-info-item">
+                <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                <a href="tel:+10000000000">+1 (000) 000-0000</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SHARED INDUSTRIAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+            <div class="brand-logo__mark" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="brand-logo__text">
+              <span class="brand-logo__name">FORMCRETE</span>
+              <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+            </div>
+          </a>
+          <p class="footer-brand__tagline">"Strength in Every Block. Quality in Every Build."</p>
+          <p class="footer-brand__desc">
+            Manufacturing and supplying concrete hollow blocks, solid blocks, cement bricks, and paver blocks for residential, commercial, and industrial construction projects.
+          </p>
+          <div class="footer-socials" aria-label="Social Media Links">
+            <a href="contact.html" aria-label="Connect via LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home</a></li>
+            <li><a href="home-2.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home 2</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> About</a></li>
+            <li><a href="products.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Products</a></li>
+            <li><a href="bulk-pricing.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Bulk Pricing</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Product Categories</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Hollow+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Hollow Blocks</a></li>
+            <li><a href="products.html?category=Solid+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Solid Blocks</a></li>
+            <li><a href="products.html?category=Cement+Bricks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Cement Bricks</a></li>
+            <li><a href="products.html?category=Paver+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Paver Blocks</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              <span>[Editable Address Placeholder] Plot 00, Industrial Manufacturing Estate, Sector 00</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+              <span>+1 (000) 000-0000 [Editable Phone]</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              <span>enquiries@formcrete.example [Editable Email]</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p style="color: var(--light-concrete-grey);">&copy; 2026 FORMCRETE. All Rights Reserved.</p>
+        <p style="color: var(--muted-grey);">Frontend Demonstration Website — Specifications &amp; Contact Details Editable.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">
+    <i class="bi bi-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Shared JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

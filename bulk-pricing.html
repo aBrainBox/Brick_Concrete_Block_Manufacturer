@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulk Pricing &amp; Project Quotations | FORMCRETE Concrete Block Manufacturer</title>
+  <meta name="description" content="Submit bulk concrete block, cement brick, and paver quotation requests to FORMCRETE. Share product selections, estimated quantities, and project site delivery details.">
+  <!-- Google Fonts: Manrope & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Pre-paint Theme & RTL Init (Prevents FOUC) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('formcrete_theme');
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        var d = localStorage.getItem('formcrete_dir');
+        if (d === 'rtl') document.documentElement.setAttribute('dir', 'rtl');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" role="region" aria-label="Company Announcement and Direct Contact">
+    <div class="container announcement-bar__inner">
+      <div class="announcement-bar__tagline">
+        <i class="bi bi-bricks" aria-hidden="true"></i>
+        <span>Reliable Concrete Solutions for Every Build.</span>
+      </div>
+      <div class="announcement-bar__contacts">
+        <a href="tel:+10000000000" class="announcement-bar__item" title="Editable Phone Placeholder">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          <span>+1 (000) 000-0000</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <a href="mailto:enquiries@formcrete.example" class="announcement-bar__item" title="Editable Email Placeholder">
+          <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          <span>enquiries@formcrete.example</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <span class="announcement-bar__item" title="Editable Operating Location">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <span>Industrial Manufacturing Zone</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL HEADER & NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+        <div class="brand-logo__mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="brand-logo__text">
+          <span class="brand-logo__name">FORMCRETE</span>
+          <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="desktop-nav__list">
+          <li><a href="index.html" class="desktop-nav__link">Home</a></li>
+          <li><a href="home-2.html" class="desktop-nav__link">Home 2</a></li>
+          <li><a href="about.html" class="desktop-nav__link">About</a></li>
+          <li><a href="products.html" class="desktop-nav__link">Products</a></li>
+          <li><a href="bulk-pricing.html" class="desktop-nav__link is-active" aria-current="page">Bulk Pricing</a></li>
+          <li><a href="contact.html" class="desktop-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- RTL Toggle Button (Right-Left Arrow Only) -->
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="rtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+
+        <!-- Theme Toggle Button (Light/Dark) -->
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+
+        <div class="header-cta">
+          <a href="bulk-pricing.html" class="btn btn--primary">
+            <span>Request a Quote</span>
+            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Hamburger Toggle Button -->
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation Drawer" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer__header">
+        <a href="index.html" class="brand-logo">
+          <div class="brand-logo__mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="brand-logo__text">
+            <span class="brand-logo__name">FORMCRETE</span>
+            <span class="brand-logo__sub">Concrete Manufacturing</span>
+          </div>
+        </a>
+        <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Close navigation menu">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer Utilities (RTL & Theme) -->
+      <div class="mobile-drawer__util-bar">
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+        <ul class="mobile-drawer__list">
+          <li><a href="index.html" class="mobile-drawer__link"><span>Home</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="home-2.html" class="mobile-drawer__link"><span>Home 2</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="about.html" class="mobile-drawer__link"><span>About</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="products.html" class="mobile-drawer__link"><span>Products</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="bulk-pricing.html" class="mobile-drawer__link is-active" aria-current="page"><span>Bulk Pricing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="contact.html" class="mobile-drawer__link"><span>Contact</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-drawer__footer">
+      <a href="bulk-pricing.html" class="btn btn--primary mobile-drawer__Footer-btn">
+        <span>Request a Quote</span>
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </a>
+      <div class="mobile-drawer__meta">
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i> +1 (000) 000-0000 [Editable]</span>
+        <span><i class="bi bi-envelope-fill" aria-hidden="true"></i> enquiries@formcrete.example</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- SECTION 01 — BULK PRICING HERO -->
+    <section class="page-hero page-hero--bulk" aria-labelledby="bulk-hero-heading">
+      <div class="container page-hero__container">
+        <div class="page-hero__content reveal">
+          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+            <span class="current" aria-current="page">Bulk Pricing</span>
+          </nav>
+          <div class="page-hero__eyebrow">
+            <span class="hero-home2__slashes" aria-hidden="true"><span></span><span></span></span>
+            <span>Project Supply &amp; Procurement</span>
+          </div>
+          <h1 id="bulk-hero-heading" class="page-hero__title">Plan Your Supply. Request Your Quote.</h1>
+          <p class="page-hero__lead">
+            Share your concrete block requirements, estimated quantities, and delivery location to receive an accurate, project-scale quotation from our commercial dispatch team.
+          </p>
+          <div class="btn-group">
+            <a href="#enquiry-form-section" class="btn btn--primary">
+              <span>Start Your Enquiry</span>
+              <i class="bi bi-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a href="products.html" class="btn btn--outline-light">
+              <span>Review Product Catalogue</span>
+              <i class="bi bi-grid-3x3-gap" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — BULK ORDER BENEFITS -->
+    <section class="section section--white" aria-labelledby="bulk-benefits-heading">
+      <div class="container">
+        <div class="benefits-technical-grid">
+          <div class="reveal">
+            <span class="eyebrow">Structured for Contractors &amp; Dealers</span>
+            <h2 id="bulk-benefits-heading" style="margin-bottom: 1rem;">Project-Scale Quotation Planning.</h2>
+            <p class="text-muted" style="margin-bottom: 1.5rem;">
+              Whether you are estimating a residential development, commercial complex, or industrial facility, our quotation workflow captures the essential product and site parameters needed to prepare an accurate supply proposal.
+            </p>
+            <div class="benefits-media-frame">
+              <img
+                src="assets/images/bulk/warehouse-stock-dispatch.jpg"
+                alt="High pallet stacks of cured concrete blocks inside industrial storage warehouse"
+                loading="lazy"
+                width="640"
+                height="400"
+              >
+              <div class="benefits-media-badge">
+                <span class="pulse-dot"></span>
+                <span>Active Yard Inventory // Ready for Pallet Dispatch</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="benefits-list-ledger reveal">
+            <div class="benefit-row">
+              <span class="benefit-row__num">01</span>
+              <div>
+                <h3>Multiple Product Options</h3>
+                <p class="text-muted">Enquire across hollow concrete blocks, solid blocks, modular cement bricks, lightweight units, and interlocking pavers.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-row__num">02</span>
+              <div>
+                <h3>Quantity-Based Enquiries</h3>
+                <p class="text-muted">Specify your required volumes in individual pieces or palletized lots based on your architectural bill of quantities.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-row__num">03</span>
+              <div>
+                <h3>Project-Specific Requirements</h3>
+                <p class="text-muted">Include block size preferences, wall applications, or phased construction schedule notes for technical review.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-row__num">04</span>
+              <div>
+                <h3>Delivery Location Details</h3>
+                <p class="text-muted">Provide your project site location and access details so dispatch logistics can be evaluated alongside product availability.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-row__num">05</span>
+              <div>
+                <h3>Direct Quotation Requests</h3>
+                <p class="text-muted">Submit structured project enquiries directly without navigating complex pricing tables or unverified online calculators.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — PRODUCT & QUANTITY SELECTION -->
+    <section class="section section--offwhite concrete-grid-bg" id="enquiry-form-section" aria-labelledby="quote-form-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Bulk Quotation Request</span>
+            <h2 id="quote-form-heading">Product &amp; Quantity Selection.</h2>
+          </div>
+          <p class="text-muted">
+            Complete the project specification fields below. Selecting a product category automatically updates the available specific block profiles.
+          </p>
+        </div>
+
+        <div class="industrial-form-shell reveal">
+          <div class="demo-disclaimer-banner" role="note">
+            <i class="bi bi-info-square-fill" aria-hidden="true"></i>
+            <div>
+              <strong>FRONTEND ENQUIRY DEMONSTRATION:</strong> This interactive quotation form demonstrates product selection, URL pre-filling, and client-side validation. No backend server is connected, and submitting this form does not transmit an order or dispatch a live quotation.
+            </div>
+          </div>
+
+          <div
+            id="prefillNoticeBanner"
+            class="demo-disclaimer-banner"
+            style="display: none; border-left-color: var(--slate-blue); background-color: rgba(38, 55, 70, 0.08);"
+            role="status"
+          >
+            <i class="bi bi-check2-square" style="color: var(--slate-blue);" aria-hidden="true"></i>
+            <div>
+              <strong>Product Preselected from Catalogue:</strong> <span id="prefillProductName"></span> has been automatically selected below. You may adjust the category or product at any time.
+            </div>
+          </div>
+
+          <form id="bulkQuoteForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="quoteCompany" class="form-label">01. Customer / Company Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="quoteCompany"
+                  name="companyName"
+                  class="form-control"
+                  placeholder="e.g. Apex Civil Contractors Ltd."
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteContactPerson" class="form-label">02. Contact Person <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="quoteContactPerson"
+                  name="contactPerson"
+                  class="form-control"
+                  placeholder="Full name of procurement or site contact"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteEmail" class="form-label">03. Email Address <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="quoteEmail"
+                  name="email"
+                  class="form-control"
+                  placeholder="procurement@company.example"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quotePhone" class="form-label">04. Phone Number <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="quotePhone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="+1 (000) 000-0000"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteCategory" class="form-label">05. Product Category <span class="req">*</span></label>
+                <select id="quoteCategory" name="productCategory" class="form-control" required>
+                  <option value="">Select Product Category...</option>
+                  <option value="Hollow Concrete Blocks">Hollow Concrete Blocks</option>
+                  <option value="Solid Concrete Blocks">Solid Concrete Blocks</option>
+                  <option value="Cement Bricks">Cement Bricks</option>
+                  <option value="Paver Blocks">Paver Blocks</option>
+                  <option value="Lightweight Concrete Blocks">Lightweight Concrete Blocks</option>
+                  <option value="Custom Concrete Blocks">Custom Concrete Blocks</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteProduct" class="form-label">06. Specific Product <span class="req">*</span></label>
+                <select id="quoteProduct" name="specificProduct" class="form-control" required>
+                  <option value="">Select Specific Product...</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteQuantity" class="form-label">07. Required Quantity <span class="req">*</span></label>
+                <input
+                  type="number"
+                  id="quoteQuantity"
+                  name="quantity"
+                  class="form-control"
+                  placeholder="e.g. 2500"
+                  min="1"
+                  step="1"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteUnit" class="form-label">08. Unit of Measurement <span class="req">*</span></label>
+                <select id="quoteUnit" name="unit" class="form-control" required>
+                  <option value="">Select Unit...</option>
+                  <option value="Pieces">Pieces</option>
+                  <option value="Pallets">Pallets</option>
+                  <option value="Other">Other (Specify in notes)</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteLocation" class="form-label">09. Delivery Location / Site Address <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="quoteLocation"
+                  name="deliveryLocation"
+                  class="form-control"
+                  placeholder="City, Industrial Sector, or Project Site Location"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteProjectType" class="form-label">10. Project Type <span class="req">*</span></label>
+                <select id="quoteProjectType" name="projectType" class="form-control" required>
+                  <option value="">Select Project Type...</option>
+                  <option value="Residential Building">Residential Building</option>
+                  <option value="Commercial Development">Commercial Development</option>
+                  <option value="Industrial Facility / Warehouse">Industrial Facility / Warehouse</option>
+                  <option value="Compound / Boundary Wall">Compound / Boundary Wall</option>
+                  <option value="Paving / Landscaping Project">Paving / Landscaping Project</option>
+                  <option value="Dealer / Distributor Stock">Dealer / Distributor Stock</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="quoteDeliveryDate" class="form-label">11. Preferred Delivery Date (Optional)</label>
+                <input
+                  type="date"
+                  id="quoteDeliveryDate"
+                  name="preferredDate"
+                  class="form-control"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="quoteUnloading" class="form-label">Site Access / Unloading Note (Optional)</label>
+                <input
+                  type="text"
+                  id="quoteUnloading"
+                  name="unloadingNote"
+                  class="form-control"
+                  placeholder="e.g. Forklift available on site / Manual unloading"
+                >
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="quoteNotes" class="form-label">12. Additional Requirements / Multiple Product List</label>
+                <textarea
+                  id="quoteNotes"
+                  name="additionalRequirements"
+                  class="form-control"
+                  placeholder="List any additional concrete block sizes, phased schedule details, or custom dimension enquiries..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="btn-group" style="margin-top: 1.75rem;">
+              <button type="submit" class="btn btn--primary">
+                <span>Validate &amp; Preview Enquiry (Demo)</span>
+                <i class="bi bi-check2-circle" aria-hidden="true"></i>
+              </button>
+              <button type="button" id="bulkFormResetBtn" class="btn btn--outline-dark">
+                <span>Reset Form</span>
+                <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="form-feedback-panel" id="bulkFormFeedback" role="status" aria-live="polite">
+              <h3><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Enquiry Validated (Frontend Demonstration)</h3>
+              <p id="bulkFeedbackSummary" style="margin-top: 0.35rem;"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — HOW BULK QUOTATION WORKS -->
+    <section class="section section--white" aria-labelledby="how-quote-works-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Quotation Process</span>
+            <h2 id="how-quote-works-heading">How Bulk Quotation Works.</h2>
+          </div>
+          <p class="text-muted">
+            Note: This website collects structured enquiry details in a frontend interface; actual commercial quotations are prepared and issued directly by the business outside this frontend demo.
+          </p>
+        </div>
+
+        <div class="workflow-steps-strip">
+          <article class="workflow-step-box reveal">
+            <div class="workflow-step-header">
+              <span class="workflow-step-badge">STEP // 01</span>
+              <div class="workflow-step-icon">
+                <i class="bi bi-box-seam" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h3>Select Your Product</h3>
+            <p>Choose your required concrete block category and specific nominal size from the product catalogue or form selector.</p>
+            <div class="workflow-step-tag"><i class="bi bi-check2"></i> 21 Catalogue Units</div>
+          </article>
+
+          <article class="workflow-step-box reveal">
+            <div class="workflow-step-header">
+              <span class="workflow-step-badge">STEP // 02</span>
+              <div class="workflow-step-icon">
+                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h3>Share Quantity &amp; Location</h3>
+            <p>Provide estimated quantities in pieces or pallets along with your project site location and preferred schedule.</p>
+            <div class="workflow-step-tag"><i class="bi bi-check2"></i> Pallet &amp; Fleet Estimates</div>
+          </article>
+
+          <article class="workflow-step-box reveal">
+            <div class="workflow-step-header">
+              <span class="workflow-step-badge">STEP // 03</span>
+              <div class="workflow-step-icon">
+                <i class="bi bi-send-check" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h3>Submit Your Requirements</h3>
+            <p>Include any additional block types, site access considerations, or phased delivery requirements in your enquiry.</p>
+            <div class="workflow-step-tag"><i class="bi bi-check2"></i> Rapid Form Dispatch</div>
+          </article>
+
+          <article class="workflow-step-box reveal">
+            <div class="workflow-step-header">
+              <span class="workflow-step-badge">STEP // 04</span>
+              <div class="workflow-step-icon">
+                <i class="bi bi-file-earmark-check" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h3>Receive a Formal Quotation</h3>
+            <p>Our manufacturing sales desk reviews inventory, batching runs, and fleet transport to issue an itemized estimate.</p>
+            <div class="workflow-step-tag"><i class="bi bi-check2"></i> Direct Factory Pricing</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 — DELIVERY & PROJECT REQUIREMENTS -->
+    <section class="section section--slate" aria-labelledby="logistics-heading">
+      <div class="container">
+        <div class="section-header-split reveal" style="border-bottom-color: rgba(255,255,255,0.2);">
+          <div class="section-header-split__left">
+            <span class="eyebrow eyebrow--light">Site Coordination Checklist</span>
+            <h2 id="logistics-heading">Delivery &amp; Project Requirements.</h2>
+          </div>
+          <p style="color: var(--light-concrete-grey);">
+            Sharing accurate site logistics information helps coordinate smooth yard dispatch and unloading at your construction site.
+          </p>
+        </div>
+
+        <div class="quality-inspection-layout">
+          <div class="quality-macro-panel reveal" style="min-height: 400px;">
+            <img
+              src="assets/images/bulk/pallet-strapping-unit.jpg"
+              alt="Strapped pallets of concrete blocks prepared for yard loading"
+              class="quality-macro-panel__img"
+              loading="lazy"
+              width="620"
+              height="420"
+            >
+            <div class="quality-macro-panel__overlay">
+              <span class="tech-tag tech-tag--orange" style="margin-bottom: 0.65rem;">Yard Staging &amp; Palletization</span>
+              <h3>Organized Dispatch Preparation</h3>
+              <p style="margin-top: 0.45rem; font-size: 0.92rem; color: var(--light-concrete-grey);">
+                Concrete blocks and pavers can be staged according to your site sequence so masonry teams receive the right profiles at each phase of construction.
+              </p>
+            </div>
+          </div>
+
+          <div class="quality-pillars reveal">
+            <div class="quality-pillar-item" style="background-color: var(--dark-charcoal); border-color: rgba(255,255,255,0.15);">
+              <div class="quality-pillar-item__icon"><i class="bi bi-123" aria-hidden="true"></i></div>
+              <div>
+                <h3 style="color: var(--white);">Required Product Quantities</h3>
+                <p style="color: var(--light-concrete-grey);">Specify total estimated pieces or pallets per block profile to assist with production batch allocation.</p>
+              </div>
+            </div>
+
+            <div class="quality-pillar-item" style="background-color: var(--dark-charcoal); border-color: rgba(255,255,255,0.15);">
+              <div class="quality-pillar-item__icon"><i class="bi bi-pin-map-fill" aria-hidden="true"></i></div>
+              <div>
+                <h3 style="color: var(--white);">Project Site Location</h3>
+                <p style="color: var(--light-concrete-grey);">Indicate the exact site location, district, or industrial zone where materials will be received.</p>
+              </div>
+            </div>
+
+            <div class="quality-pillar-item" style="background-color: var(--dark-charcoal); border-color: rgba(255,255,255,0.15);">
+              <div class="quality-pillar-item__icon"><i class="bi bi-truck-flatbed" aria-hidden="true"></i></div>
+              <div>
+                <h3 style="color: var(--white);">Access or Unloading Requirements</h3>
+                <p style="color: var(--light-concrete-grey);">Note road width constraints, gate clearances, and whether site forklifts or manual unloading teams are used.</p>
+              </div>
+            </div>
+
+            <div class="quality-pillar-item" style="background-color: var(--dark-charcoal); border-color: rgba(255,255,255,0.15);">
+              <div class="quality-pillar-item__icon"><i class="bi bi-calendar-event" aria-hidden="true"></i></div>
+              <div>
+                <h3 style="color: var(--white);">Preferred Delivery Schedule</h3>
+                <p style="color: var(--light-concrete-grey);">Let us know whether your project requires a single lot dispatch or phased deliveries across multiple weeks.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — FREQUENTLY ASKED QUESTIONS -->
+    <section class="section section--offwhite" aria-labelledby="bulk-faq-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Quotation Enquiry Guidance</span>
+            <h2 id="bulk-faq-heading">Frequently Asked Questions.</h2>
+          </div>
+          <p class="text-muted">Common questions regarding bulk concrete block enquiries and project specifications.</p>
+        </div>
+
+        <div class="faq-container reveal">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="bulk-faq-1">
+                <span>How can I request bulk pricing?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+            </h3>
+            <div id="bulk-faq-1" class="faq-panel">
+              <div class="faq-panel__inner">
+                You can request bulk pricing by completing the Product &amp; Quantity Selection form on this page or by clicking "Request Quote" on any item in our Products Catalogue, which automatically preselects that unit in the form.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="bulk-faq-2">
+                <span>Can I enquire about multiple products?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+            </h3>
+            <div id="bulk-faq-2" class="faq-panel">
+              <div class="faq-panel__inner">
+                Yes. Select your primary concrete block profile in the dropdown fields and list any additional block sizes, cement bricks, or paver quantities in the "Additional Requirements" text area.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="bulk-faq-3">
+                <span>Can I request a specific block size?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+            </h3>
+            <div id="bulk-faq-3" class="faq-panel">
+              <div class="faq-panel__inner">
+                Yes. Choose from our standard 4-inch, 6-inch, 8-inch, 10-inch, and large-format profiles, or select "Custom Concrete Blocks" to describe project-specific dimensional requirements.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="bulk-faq-4">
+                <span>What quantity information should I provide?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+            </h3>
+            <div id="bulk-faq-4" class="faq-panel">
+              <div class="faq-panel__inner">
+                Provide your estimated requirement in either individual Pieces or Pallets. If your project is divided into phases, you can also mention the estimated monthly or stage-wise schedule in the notes field.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="bulk-faq-5">
+                <span>Can I share my project location?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+            </h3>
+            <div id="bulk-faq-5" class="faq-panel">
+              <div class="faq-panel__inner">
+                Yes. The Delivery Location field allows you to specify the city, sector, or project site address along with optional site access and unloading notes.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="bulk-faq-6">
+                <span>How will I receive a quotation?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+            </h3>
+            <div id="bulk-faq-6" class="faq-panel">
+              <div class="faq-panel__inner">
+                Please note that this website is a frontend demonstration interface. In an active business deployment, submitted enquiry details are reviewed by the manufacturer's sales team, who respond via email or phone with a formal quotation.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — FINAL CTA (ENTERPRISE SUPPLY & LOGISTICS SHOWCASE) -->
+    <section class="section bulk-cta-section concrete-grid-bg" aria-labelledby="bulk-final-cta">
+      <div class="container">
+        <div class="bulk-cta-card reveal">
+          <!-- Left Column: Copy & Value Proposition -->
+          <div class="bulk-cta-card__content">
+            <div>
+              <div class="bulk-cta-card__badge">
+                <i class="bi bi-truck" aria-hidden="true"></i>
+                <span>Direct Plant Supply // High-Volume Logistics</span>
+              </div>
+              
+              <h2 id="bulk-final-cta" class="bulk-cta-card__title">
+                Your Next Project Starts with the Right Supply.
+              </h2>
+              
+              <p class="bulk-cta-card__lead">
+                From foundation masonry and structural framing to industrial paving grids — partner with our dedicated manufacturing plant for volume-tier pricing, scheduled fleet dispatch, and certified ASTM/IS compliance.
+              </p>
+
+              <!-- Highlights Row -->
+              <div class="bulk-cta-perks">
+                <div class="bulk-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Phased Construction Dispatch</strong>
+                    <span>Deliveries synchronized with your floor casting and masonry schedule</span>
+                  </div>
+                </div>
+                <div class="bulk-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Crane Truck Unloading</strong>
+                    <span>Strapped pallet offloading directly onto active site floor slabs</span>
+                  </div>
+                </div>
+                <div class="bulk-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Volume Price Locks</strong>
+                    <span>Guaranteed unit rates and priority kiln batching for active project runs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="bulk-cta-actions">
+              <a href="products.html" class="btn btn--primary">
+                <span>Explore Full Catalogue</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="btn btn--outline-light">
+                <i class="bi bi-telephone-inbound" aria-hidden="true"></i>
+                <span>Contact Commercial Desk</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual Yard & Logistics Showcase Card -->
+          <div class="bulk-cta-card__visual">
+            <div class="bulk-cta-media-frame">
+              <img
+                src="assets/images/bulk/bulk-yard-pallets-hero.jpg"
+                alt="FormCrete high-volume concrete block yard storage and fleet loading"
+                loading="lazy"
+                width="620"
+                height="440"
+              >
+              <div class="bulk-cta-media-badge">
+                <span class="pulse-dot"></span>
+                <span>Active Yard Fleet Dispatch // Live Loading</span>
+              </div>
+            </div>
+
+            <!-- Quick Operational Metrics Strip -->
+            <div class="bulk-cta-specs-strip">
+              <div class="bulk-cta-spec-box">
+                <span class="bulk-cta-spec-label">Daily Capacity</span>
+                <strong class="bulk-cta-spec-val">45,000+ Units</strong>
+              </div>
+              <div class="bulk-cta-spec-box">
+                <span class="bulk-cta-spec-label">Fleet Turnaround</span>
+                <strong class="bulk-cta-spec-val">24–48 Hours</strong>
+              </div>
+              <div class="bulk-cta-spec-box">
+                <span class="bulk-cta-spec-label">Transit Loss</span>
+                <strong class="bulk-cta-spec-val">&lt; 0.5% Target</strong>
+              </div>
+            </div>
+
+            <!-- Direct Dispatch Hotline Pill -->
+            <div class="bulk-cta-info-bar">
+              <span class="bulk-cta-info-item">
+                <i class="bi bi-truck" aria-hidden="true"></i>
+                <span>Commercial Dispatch Hotline:</span>
+              </span>
+              <span class="bulk-cta-info-item">
+                <a href="tel:+10000000000">+1 (000) 000-0000</a>
+                <span>(Mon–Sat 07:00–18:00)</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SHARED INDUSTRIAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+            <div class="brand-logo__mark" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="brand-logo__text">
+              <span class="brand-logo__name">FORMCRETE</span>
+              <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+            </div>
+          </a>
+          <p class="footer-brand__tagline">"Strength in Every Block. Quality in Every Build."</p>
+          <p class="footer-brand__desc">
+            Manufacturing and supplying concrete hollow blocks, solid blocks, cement bricks, and paver blocks for residential, commercial, and industrial construction projects.
+          </p>
+          <div class="footer-socials" aria-label="Social Media Links">
+            <a href="contact.html" aria-label="Connect via LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home</a></li>
+            <li><a href="home-2.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home 2</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> About</a></li>
+            <li><a href="products.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Products</a></li>
+            <li><a href="bulk-pricing.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Bulk Pricing</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Product Categories</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Hollow+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Hollow Blocks</a></li>
+            <li><a href="products.html?category=Solid+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Solid Blocks</a></li>
+            <li><a href="products.html?category=Cement+Bricks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Cement Bricks</a></li>
+            <li><a href="products.html?category=Paver+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Paver Blocks</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              <span>[Editable Address Placeholder] Plot 00, Industrial Manufacturing Estate, Sector 00</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+              <span>+1 (000) 000-0000 [Editable Phone]</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              <span>enquiries@formcrete.example [Editable Email]</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p style="color: var(--light-concrete-grey);">&copy; 2026 FORMCRETE. All Rights Reserved.</p>
+        <p style="color: var(--muted-grey);">Frontend Demonstration Website — Specifications &amp; Contact Details Editable.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">
+    <i class="bi bi-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Shared JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

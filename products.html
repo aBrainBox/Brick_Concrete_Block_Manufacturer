@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Catalogue | FORMCRETE — Concrete Blocks, Bricks &amp; Pavers</title>
+  <meta name="description" content="Explore the FORMCRETE concrete product catalogue including hollow concrete blocks, solid blocks, cement bricks, interlocking pavers, lightweight blocks, and custom dimensions.">
+  <!-- Google Fonts: Manrope & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Pre-paint Theme & RTL Init (Prevents FOUC) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('formcrete_theme');
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        var d = localStorage.getItem('formcrete_dir');
+        if (d === 'rtl') document.documentElement.setAttribute('dir', 'rtl');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" role="region" aria-label="Company Announcement and Direct Contact">
+    <div class="container announcement-bar__inner">
+      <div class="announcement-bar__tagline">
+        <i class="bi bi-bricks" aria-hidden="true"></i>
+        <span>Reliable Concrete Solutions for Every Build.</span>
+      </div>
+      <div class="announcement-bar__contacts">
+        <a href="tel:+10000000000" class="announcement-bar__item" title="Editable Phone Placeholder">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          <span>+1 (000) 000-0000</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <a href="mailto:enquiries@formcrete.example" class="announcement-bar__item" title="Editable Email Placeholder">
+          <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          <span>enquiries@formcrete.example</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <span class="announcement-bar__item" title="Editable Operating Location">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <span>Industrial Manufacturing Zone</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL HEADER & NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+        <div class="brand-logo__mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="brand-logo__text">
+          <span class="brand-logo__name">FORMCRETE</span>
+          <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="desktop-nav__list">
+          <li><a href="index.html" class="desktop-nav__link">Home</a></li>
+          <li><a href="home-2.html" class="desktop-nav__link">Home 2</a></li>
+          <li><a href="about.html" class="desktop-nav__link">About</a></li>
+          <li><a href="products.html" class="desktop-nav__link is-active" aria-current="page">Products</a></li>
+          <li><a href="bulk-pricing.html" class="desktop-nav__link">Bulk Pricing</a></li>
+          <li><a href="contact.html" class="desktop-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- RTL Toggle Button (Right-Left Arrow Only) -->
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="rtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+
+        <!-- Theme Toggle Button (Light/Dark) -->
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+
+        <div class="header-cta">
+          <a href="bulk-pricing.html" class="btn btn--primary">
+            <span>Request a Quote</span>
+            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Hamburger Toggle Button -->
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation Drawer" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer__header">
+        <a href="index.html" class="brand-logo">
+          <div class="brand-logo__mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="brand-logo__text">
+            <span class="brand-logo__name">FORMCRETE</span>
+            <span class="brand-logo__sub">Concrete Manufacturing</span>
+          </div>
+        </a>
+        <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Close navigation menu">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer Utilities (RTL & Theme) -->
+      <div class="mobile-drawer__util-bar">
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+        <ul class="mobile-drawer__list">
+          <li><a href="index.html" class="mobile-drawer__link"><span>Home</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="home-2.html" class="mobile-drawer__link"><span>Home 2</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="about.html" class="mobile-drawer__link"><span>About</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="products.html" class="mobile-drawer__link is-active" aria-current="page"><span>Products</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="bulk-pricing.html" class="mobile-drawer__link"><span>Bulk Pricing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="contact.html" class="mobile-drawer__link"><span>Contact</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-drawer__footer">
+      <a href="bulk-pricing.html" class="btn btn--primary mobile-drawer__Footer-btn">
+        <span>Request a Quote</span>
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </a>
+      <div class="mobile-drawer__meta">
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i> +1 (000) 000-0000 [Editable]</span>
+        <span><i class="bi bi-envelope-fill" aria-hidden="true"></i> enquiries@formcrete.example</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- SECTION 01 — PRODUCT HERO -->
+    <section class="page-hero page-hero--products" aria-labelledby="products-hero-heading">
+      <div class="container page-hero__container">
+        <div class="page-hero__content reveal">
+          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+            <span class="current" aria-current="page">Products</span>
+          </nav>
+          <div class="page-hero__eyebrow">
+            <span class="hero-home2__slashes" aria-hidden="true"><span></span><span></span></span>
+            <span>Technical Product Catalogue</span>
+          </div>
+          <h1 id="products-hero-heading" class="page-hero__title">Concrete Solutions for Every Structure.</h1>
+          <p class="page-hero__lead">
+            Explore our comprehensive range of high-performance hollow blocks, solid blocks, cement bricks, and interlocking pavers engineered for enduring structural integrity.
+          </p>
+          <div class="btn-group">
+            <a href="#catalogue-section" class="btn btn--primary">
+              <span>Browse Catalogue</span>
+              <i class="bi bi-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a href="bulk-pricing.html" class="btn btn--outline-light">
+              <span>Request Bulk Quote</span>
+              <i class="bi bi-clipboard2-data" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — PRODUCT CATEGORY EXPLORER -->
+    <section class="section section--white" aria-labelledby="category-explorer-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Select Product Line</span>
+            <h2 id="category-explorer-heading">Product Category Explorer.</h2>
+          </div>
+          <button type="button" class="btn btn--outline-dark btn--sm js-clear-filters">
+            <span>Show All Categories (21)</span>
+          </button>
+        </div>
+
+        <div class="category-explorer-strip reveal" role="group" aria-label="Filter by Product Category">
+          <button type="button" class="cat-explorer-btn" data-category="Hollow Concrete Blocks">
+            <span class="cat-explorer-btn__num">01 // 05 UNITS</span>
+            <span class="cat-explorer-btn__name">Hollow Concrete Blocks</span>
+          </button>
+          <button type="button" class="cat-explorer-btn" data-category="Solid Concrete Blocks">
+            <span class="cat-explorer-btn__num">02 // 04 UNITS</span>
+            <span class="cat-explorer-btn__name">Solid Concrete Blocks</span>
+          </button>
+          <button type="button" class="cat-explorer-btn" data-category="Cement Bricks">
+            <span class="cat-explorer-btn__num">03 // 03 UNITS</span>
+            <span class="cat-explorer-btn__name">Cement Bricks</span>
+          </button>
+          <button type="button" class="cat-explorer-btn" data-category="Paver Blocks">
+            <span class="cat-explorer-btn__num">04 // 04 UNITS</span>
+            <span class="cat-explorer-btn__name">Paver Blocks</span>
+          </button>
+          <button type="button" class="cat-explorer-btn" data-category="Lightweight Concrete Blocks">
+            <span class="cat-explorer-btn__num">05 // 02 UNITS</span>
+            <span class="cat-explorer-btn__name">Lightweight Concrete Blocks</span>
+          </button>
+          <button type="button" class="cat-explorer-btn" data-category="Custom Concrete Blocks">
+            <span class="cat-explorer-btn__num">06 // 03 UNITS</span>
+            <span class="cat-explorer-btn__name">Custom Concrete Blocks</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — PRODUCT CATALOGUE & FILTERING -->
+    <section class="section section--offwhite concrete-grid-bg" id="catalogue-section" aria-labelledby="catalogue-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Specification &amp; Enquiry Directory</span>
+            <h2 id="catalogue-heading">Complete Product Catalogue.</h2>
+          </div>
+          <p class="text-muted">
+            Note: Listed dimensions are illustrative sample specifications. Select any unit to view technical details or prefill a quotation request.
+          </p>
+        </div>
+
+        <div class="catalogue-controls reveal" role="search" aria-label="Product Catalogue Filters">
+          <div class="catalogue-controls__grid">
+            <div class="filter-field">
+              <label for="filterSearch">Search Products</label>
+              <input
+                type="search"
+                id="filterSearch"
+                class="filter-input"
+                placeholder="Search by block name, size, or use..."
+              >
+            </div>
+
+            <div class="filter-field">
+              <label for="filterCategory">Product Category</label>
+              <select id="filterCategory" class="filter-select">
+                <option value="all">All Categories</option>
+                <option value="Hollow Concrete Blocks">Hollow Concrete Blocks</option>
+                <option value="Solid Concrete Blocks">Solid Concrete Blocks</option>
+                <option value="Cement Bricks">Cement Bricks</option>
+                <option value="Paver Blocks">Paver Blocks</option>
+                <option value="Lightweight Concrete Blocks">Lightweight Concrete Blocks</option>
+                <option value="Custom Concrete Blocks">Custom Concrete Blocks</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filterSize">Block Size Class</label>
+              <select id="filterSize" class="filter-select">
+                <option value="all">All Sizes</option>
+                <option value="4-Inch Class">4-Inch Class</option>
+                <option value="6-Inch Class">6-Inch Class</option>
+                <option value="8-Inch Class">8-Inch Class</option>
+                <option value="10-Inch Class">10-Inch Class</option>
+                <option value="Large Format">Large Format</option>
+                <option value="Modular Brick">Modular Brick</option>
+                <option value="Paver Unit">Paver Unit</option>
+                <option value="Custom Profile">Custom Profile</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filterType">Product Type</label>
+              <select id="filterType" class="filter-select">
+                <option value="all">All Types</option>
+                <option value="Hollow Core">Hollow Core</option>
+                <option value="Solid Dense">Solid Dense</option>
+                <option value="Modular Brick">Modular Brick</option>
+                <option value="Surface Paver">Surface Paver</option>
+                <option value="Lightweight Cellular">Lightweight Cellular</option>
+                <option value="Custom Moulded">Custom Moulded</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filterApplication">Primary Application</label>
+              <select id="filterApplication" class="filter-select">
+                <option value="all">All Applications</option>
+                <option value="External Walls">External Walls</option>
+                <option value="Internal Walls">Internal Walls</option>
+                <option value="Commercial Structures">Commercial Structures</option>
+                <option value="Industrial Projects">Industrial Projects</option>
+                <option value="Paving Applications">Paving Applications</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="catalogue-status-bar">
+            <div class="catalogue-count" id="productCountText" aria-live="polite">
+              Showing 21 of 21 Catalogue Products
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <label for="filterSort" style="font-family: var(--font-heading); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: var(--slate-blue);">Sort By:</label>
+                <select id="filterSort" class="filter-select" style="width: auto; min-height: 38px; padding: 0.35rem 0.75rem;">
+                  <option value="default">Category Order</option>
+                  <option value="name-asc">Product Name (A – Z)</option>
+                  <option value="name-desc">Product Name (Z – A)</option>
+                </select>
+              </div>
+
+              <button type="button" class="btn btn--outline-dark btn--sm js-clear-filters">
+                <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+                <span>Clear Filters</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-catalogue-grid" id="productCatalogueGrid" aria-live="polite"></div>
+
+        <div class="no-results-box" id="noResultsBox" role="status">
+          <i class="bi bi-search" style="font-size: 2rem; color: var(--construction-orange);" aria-hidden="true"></i>
+          <h3>No Matching Concrete Products Found</h3>
+          <p class="text-muted">Try adjusting your search keyword, block size, or application filter criteria.</p>
+          <button type="button" class="btn btn--primary btn--sm js-clear-filters">
+            <span>Reset All Filters</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — PRODUCT DETAIL VIEW (Accessible Modal) -->
+    <div
+      class="product-modal-backdrop"
+      id="productModalBackdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalProductTitle"
+      aria-hidden="true"
+    >
+      <div class="product-modal">
+        <div class="product-modal__header">
+          <span class="tech-tag tech-tag--orange" id="modalProductCategory">Hollow Concrete Blocks</span>
+          <button type="button" class="product-modal__close" id="productModalClose" aria-label="Close product details modal">
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="product-modal__content">
+          <div>
+            <div class="product-modal__image-wrap">
+              <img
+                id="modalProductImg"
+                src="assets/images/products/hollow-block-6-inch.jpg"
+                alt="Selected concrete block product detail"
+                width="480"
+                height="360"
+              >
+              <div class="product-modal__sample-note">
+                <i class="bi bi-info-circle-fill" style="color: var(--construction-orange);" aria-hidden="true"></i>
+                Sample catalogue entry. Dimensions and specifications are editable and illustrative.
+              </div>
+            </div>
+          </div>
+          <div class="product-modal__details">
+            <h2 id="modalProductTitle" style="font-size: 1.65rem;">6-Inch Hollow Block</h2>
+            <p id="modalProductDesc" class="text-muted">
+              Detailed product description and construction use overview.
+            </p>
+            <div class="product-modal__spec-list">
+              <div class="product-modal__spec-row">
+                <span>Illustrative Dimensions:</span>
+                <strong id="modalProductDimensions">390 × 150 × 190 mm (Sample)</strong>
+              </div>
+              <div class="product-modal__spec-row">
+                <span>Size Class:</span>
+                <strong id="modalProductSize">6-Inch Class</strong>
+              </div>
+              <div class="product-modal__spec-row">
+                <span>Unit Configuration:</span>
+                <strong id="modalProductType">Hollow Core</strong>
+              </div>
+              <div class="product-modal__spec-row">
+                <span>Common Applications:</span>
+                <strong id="modalProductApplications">Exterior Infill Masonry • Compound Walls</strong>
+              </div>
+              <div class="product-modal__spec-row">
+                <span>Technical Information:</span>
+                <strong id="modalProductTech">Two-core standard cavity | Square edge profile</strong>
+              </div>
+            </div>
+            <div class="btn-group" style="margin-top: 0.5rem;">
+              <a href="bulk-pricing.html?product=hollow-block-6-inch" id="modalRequestQuoteBtn" class="btn btn--primary">
+                <span>Request Quote for This Product</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 05 — PRODUCT APPLICATION GUIDE -->
+    <section class="section section--white" aria-labelledby="app-guide-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Site Deployment Examples</span>
+            <h2 id="app-guide-heading">Product Application Guide.</h2>
+          </div>
+          <p class="text-muted">
+            How contractors and engineers deploy FORMCRETE masonry and paving units across key structural zones.
+          </p>
+        </div>
+
+        <div class="app-guide-strip">
+          <article class="app-guide-col reveal">
+            <div class="app-guide-col__img">
+              <img src="assets/images/products/hollow-block-6-inch.jpg" alt="Concrete blocks for External Walls" loading="lazy" width="320" height="240">
+            </div>
+            <div class="app-guide-col__body">
+              <span class="tech-tag">ZONE // 01</span>
+              <h3>External Walls</h3>
+              <p class="text-muted" style="font-size: 0.88rem;">
+                6-inch and 8-inch hollow or solid blocks used for building envelopes and weather-protected perimeter walls.
+              </p>
+            </div>
+          </article>
+
+          <article class="app-guide-col reveal">
+            <div class="app-guide-col__img">
+              <img src="assets/images/products/hollow-block-4-inch.jpg" alt="Concrete blocks for Internal Walls" loading="lazy" width="320" height="240">
+            </div>
+            <div class="app-guide-col__body">
+              <span class="tech-tag">ZONE // 02</span>
+              <h3>Internal Walls</h3>
+              <p class="text-muted" style="font-size: 0.88rem;">
+                4-inch partition blocks and modular cement bricks for room dividers, corridors, and utility shafts.
+              </p>
+            </div>
+          </article>
+
+          <article class="app-guide-col reveal">
+            <div class="app-guide-col__img">
+              <img src="assets/images/products/lightweight-concrete-block.jpg" alt="Concrete blocks for Commercial Structures" loading="lazy" width="320" height="240">
+            </div>
+            <div class="app-guide-col__body">
+              <span class="tech-tag">ZONE // 03</span>
+              <h3>Commercial Structures</h3>
+              <p class="text-muted" style="font-size: 0.88rem;">
+                Lightweight cellular units and high-precision blocks for multi-storey offices, retail centres, and institutions.
+              </p>
+            </div>
+          </article>
+
+          <article class="app-guide-col reveal">
+            <div class="app-guide-col__img">
+              <img src="assets/images/products/hollow-block-10-inch.jpg" alt="Concrete blocks for Industrial Projects" loading="lazy" width="320" height="240">
+            </div>
+            <div class="app-guide-col__body">
+              <span class="tech-tag">ZONE // 04</span>
+              <h3>Industrial Projects</h3>
+              <p class="text-muted" style="font-size: 0.88rem;">
+                10-inch hollow units and heavy solid blocks for warehouses, factories, and high-clearance boundary walls.
+              </p>
+            </div>
+          </article>
+
+          <article class="app-guide-col reveal">
+            <div class="app-guide-col__img">
+              <img src="assets/images/products/paver-zigzag.jpg" alt="Concrete blocks for Paving Applications" loading="lazy" width="320" height="240">
+            </div>
+            <div class="app-guide-col__body">
+              <span class="tech-tag">ZONE // 05</span>
+              <h3>Paving Applications</h3>
+              <p class="text-muted" style="font-size: 0.88rem;">
+                Interlocking zigzag, dumbbell, rectangular, and square pavers for driveways, yards, and walkways.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — TECHNICAL SPECIFICATIONS & COMPRESSIVE LOAD MATRIX -->
+    <section class="section section--offwhite concrete-grid-bg" id="spec-matrix" aria-labelledby="matrix-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Engineering Benchmarks &amp; Data</span>
+            <h2 id="matrix-heading">Physical &amp; Structural Performance Matrix.</h2>
+          </div>
+          <p class="text-muted">
+            Comparative technical parameters across FormCrete certified unit lines verified by independent crushing tests and absorption audits.
+          </p>
+        </div>
+
+        <div class="spec-matrix-wrapper reveal">
+          <div class="table-responsive spec-table-scroll">
+            <table class="spec-matrix-table" aria-label="Product Technical Specifications Matrix">
+              <thead>
+                <tr>
+                  <th scope="col">Product Class</th>
+                  <th scope="col">Nominal Dimensions (mm)</th>
+                  <th scope="col">Compressive Strength</th>
+                  <th scope="col">Dry Density</th>
+                  <th scope="col">Water Absorption</th>
+                  <th scope="col">Standard Benchmark</th>
+                  <th scope="col">Primary Engineering Use</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="matrix-prod-name">
+                      <strong>8-Inch Hollow Core Block</strong>
+                      <span class="tech-tag tech-tag--orange">Hollow Core</span>
+                    </div>
+                  </td>
+                  <td><code>390 × 190 × 190</code></td>
+                  <td><span class="spec-badge spec-badge--green">≥ 13.5 MPa</span></td>
+                  <td>1,320 kg/m³</td>
+                  <td>&lt; 6.2%</td>
+                  <td>ASTM C90 / IS 2185</td>
+                  <td>Multi-storey load-bearing &amp; perimeter walls</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="matrix-prod-name">
+                      <strong>6-Inch Hollow Core Block</strong>
+                      <span class="tech-tag tech-tag--orange">Hollow Core</span>
+                    </div>
+                  </td>
+                  <td><code>390 × 150 × 190</code></td>
+                  <td><span class="spec-badge spec-badge--green">≥ 13.1 MPa</span></td>
+                  <td>1,350 kg/m³</td>
+                  <td>&lt; 6.5%</td>
+                  <td>ASTM C90 / IS 2185</td>
+                  <td>Framed infill &amp; exterior envelope masonry</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="matrix-prod-name">
+                      <strong>4-Inch Partition Block</strong>
+                      <span class="tech-tag">Partition</span>
+                    </div>
+                  </td>
+                  <td><code>390 × 100 × 190</code></td>
+                  <td><span class="spec-badge">≥ 10.5 MPa</span></td>
+                  <td>1,420 kg/m³</td>
+                  <td>&lt; 6.8%</td>
+                  <td>IS 2185 (Part 1)</td>
+                  <td>Non-load-bearing room dividers &amp; utility shafts</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="matrix-prod-name">
+                      <strong>High-Density Solid Block</strong>
+                      <span class="tech-tag tech-tag--orange">Solid Dense</span>
+                    </div>
+                  </td>
+                  <td><code>390 × 190 × 190</code></td>
+                  <td><span class="spec-badge spec-badge--green">≥ 17.5 MPa</span></td>
+                  <td>1,980 kg/m³</td>
+                  <td>&lt; 5.2%</td>
+                  <td>ASTM C90 Class N</td>
+                  <td>Heavy foundation courses &amp; retaining walls</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="matrix-prod-name">
+                      <strong>Heavy-Duty Interlocking Paver</strong>
+                      <span class="tech-tag">Vehicular Paver</span>
+                    </div>
+                  </td>
+                  <td><code>225 × 112.5 × 80</code></td>
+                  <td><span class="spec-badge spec-badge--green">≥ 45.0 MPa</span></td>
+                  <td>2,280 kg/m³</td>
+                  <td>&lt; 4.2%</td>
+                  <td>IS 15658 / BS EN 1338</td>
+                  <td>Port terminals, logistics depots &amp; loading bays</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="matrix-prod-name">
+                      <strong>Precision Cement Brick</strong>
+                      <span class="tech-tag">Modular Brick</span>
+                    </div>
+                  </td>
+                  <td><code>230 × 110 × 75</code></td>
+                  <td><span class="spec-badge">≥ 12.0 MPa</span></td>
+                  <td>1,850 kg/m³</td>
+                  <td>&lt; 5.8%</td>
+                  <td>IS 1077 Heavy Duty</td>
+                  <td>Exposed architectural &amp; reinforced brickwork</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="matrix-prod-name">
+                      <strong>Lightweight Cellular Unit</strong>
+                      <span class="tech-tag">Thermal Infill</span>
+                    </div>
+                  </td>
+                  <td><code>600 × 200 × 150</code></td>
+                  <td><span class="spec-badge">≥ 4.5 MPa</span></td>
+                  <td>680 kg/m³</td>
+                  <td>&lt; 11.5%</td>
+                  <td>IS 2185 (Part 3)</td>
+                  <td>High-rise dead-load reduction &amp; cold insulation</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="matrix-footer-note">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            <span>All metrics verified through continuous 28-day batch crushing reports. Project-specific mix designs and high-load formulations (up to 55 MPa) are available upon request.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — BESPOKE MOULDING & CUSTOM MANUFACTURING PROCESS -->
+    <section class="section section--white" id="custom-manufacturing" aria-labelledby="custom-process-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Engineered To Specification</span>
+            <h2 id="custom-process-heading">Custom Moulding &amp; Batch Production.</h2>
+          </div>
+          <p class="text-muted">
+            From architectural drawings to calibrated press moulds — how we fabricate specialized profiles, kerbs, and lintel channels for large-scale construction schedules.
+          </p>
+        </div>
+
+        <div class="custom-process-grid reveal">
+          <div class="custom-process-step">
+            <div class="process-step__header">
+              <span class="process-step__num">01</span>
+              <div class="process-step__icon">
+                <i class="bi bi-pencil-square" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h4>CAD Profile &amp; Mould Design</h4>
+            <p>Contractors share CAD drawings or physical cross-sections. Our tooling engineers fabricate hardened CNC steel mould boxes with draft angles engineered for clean stripping.</p>
+            <div class="process-step__tag"><i class="bi bi-check2"></i> ±1.0mm Tooling Tolerance</div>
+          </div>
+
+          <div class="custom-process-step">
+            <div class="process-step__header">
+              <span class="process-step__num">02</span>
+              <div class="process-step__icon">
+                <i class="bi bi-sliders" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h4>Tailored Mix &amp; Admixtures</h4>
+            <p>Batching formulations calibrated with graded aggregates, binder ratios, water-repellent polymers, or integral pigments tailored to the site's structural exposure.</p>
+            <div class="process-step__tag"><i class="bi bi-check2"></i> Custom Admixture Blends</div>
+          </div>
+
+          <div class="custom-process-step">
+            <div class="process-step__header">
+              <span class="process-step__num">03</span>
+              <div class="process-step__icon">
+                <i class="bi bi-speedometer2" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h4>Sample Run &amp; Lab Crushing</h4>
+            <p>We execute a pilot run of 20 units tested on our 2,000 kN compression press to verify load capacity, density, and absorption prior to green-lighting volume production.</p>
+            <div class="process-step__tag"><i class="bi bi-check2"></i> Signed Batch Certificate</div>
+          </div>
+
+          <div class="custom-process-step">
+            <div class="process-step__header">
+              <span class="process-step__num">04</span>
+              <div class="process-step__icon">
+                <i class="bi bi-truck" aria-hidden="true"></i>
+              </div>
+            </div>
+            <h4>Palletized Staged Logistics</h4>
+            <p>Units are edge-guarded, robotic-strapped, and shrink-wrapped onto branded wooden pallets, dispatched in phased fleet runs with crane offloading directly to floor decks.</p>
+            <div class="process-step__tag"><i class="bi bi-check2"></i> Zero-Breakage Guarantee</div>
+          </div>
+        </div>
+
+        <div class="custom-process-banner reveal">
+          <div class="custom-process-banner__content">
+            <div class="custom-process-banner__left">
+              <div class="custom-process-banner__icon">
+                <i class="bi bi-rulers" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3>Need Bespoke Profiles for Your Project?</h3>
+                <p>Discuss your civil or architectural mould requirements directly with our senior plant metallurgist and concrete mix engineers.</p>
+              </div>
+            </div>
+            <div class="custom-process-banner__actions">
+              <a href="bulk-pricing.html" class="btn btn--primary">
+                <span>Submit Mould Specifications</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="btn btn--outline-light">
+                <span>Consult Engineering Desk</span>
+                <i class="bi bi-telephone" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 — PRODUCT ENQUIRY CTA -->
+    <section class="section section--slate" aria-labelledby="product-enquiry-heading">
+      <div class="container">
+        <div class="section-header-split reveal" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
+          <div class="section-header-split__left">
+            <span class="eyebrow eyebrow--light">Project-Specific Quotations</span>
+            <h2 id="product-enquiry-heading">Need a Specific Block Size or Type?</h2>
+            <p style="margin-top: 0.75rem; color: var(--light-concrete-grey);">
+              Share your product requirements and request a quotation.
+            </p>
+          </div>
+          <a href="bulk-pricing.html" class="btn btn--primary">
+            <span>Request Product Pricing</span>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 — FINAL CTA (SHOWCASE CARD) -->
+    <section class="section bulk-cta-section concrete-grid-bg" aria-labelledby="products-final-cta">
+      <div class="container">
+        <div class="bulk-cta-card reveal">
+          <!-- Left Column -->
+          <div class="bulk-cta-card__content">
+            <div>
+              <div class="bulk-cta-card__badge">
+                <i class="bi bi-bricks" aria-hidden="true"></i>
+                <span>Certified Masonry Supply // Direct Plant Dispatch</span>
+              </div>
+              <h2 id="products-final-cta" class="bulk-cta-card__title">
+                Let's Find the Right Concrete Solution for Your Build.
+              </h2>
+              <p class="bulk-cta-card__lead">
+                Whether you need high-density load-bearing blocks for multi-storey frames, interlocking pavers for logistics hardscapes, or bespoke moulds — our plant delivers verified quality to site.
+              </p>
+              <div class="bulk-cta-perks">
+                <div class="bulk-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>21 Technical Product Lines</strong>
+                    <span>Hollow, solid, brick, paver, and custom configurations</span>
+                  </div>
+                </div>
+                <div class="bulk-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Third-Party Lab Reports</strong>
+                    <span>ASTM C90 &amp; IS 2185 certified crushing strength with every lot</span>
+                  </div>
+                </div>
+                <div class="bulk-cta-perk">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <div>
+                    <strong>Crane Truck Offloading</strong>
+                    <span>Palletized zero-breakage delivery direct to floor decks</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bulk-cta-actions">
+              <a href="bulk-pricing.html" class="btn btn--primary">
+                <span>Request Bulk Pricing</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="btn btn--outline-light">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <span>Speak with an Engineer</span>
+              </a>
+            </div>
+          </div>
+          <!-- Right Column -->
+          <div class="bulk-cta-card__visual">
+            <div class="bulk-cta-media-frame">
+              <img
+                src="assets/images/home/home2-commercial-infrastructure-project.jpg"
+                alt="FormCrete concrete masonry deployed on commercial infrastructure project"
+                loading="lazy"
+                width="620"
+                height="440"
+              >
+              <div class="bulk-cta-media-badge">
+                <span class="pulse-dot"></span>
+                <span>Active Commercial Infrastructure Deployment</span>
+              </div>
+            </div>
+            <div class="bulk-cta-specs-strip">
+              <div class="bulk-cta-spec-box">
+                <span class="bulk-cta-spec-label">Catalogue Units</span>
+                <strong class="bulk-cta-spec-val">21 Certified</strong>
+              </div>
+              <div class="bulk-cta-spec-box">
+                <span class="bulk-cta-spec-label">Daily Capacity</span>
+                <strong class="bulk-cta-spec-val">45,000+ Units</strong>
+              </div>
+              <div class="bulk-cta-spec-box">
+                <span class="bulk-cta-spec-label">Compressive Max</span>
+                <strong class="bulk-cta-spec-val">Up to 55 MPa</strong>
+              </div>
+            </div>
+            <div class="bulk-cta-info-bar">
+              <span class="bulk-cta-info-item">
+                <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                <span>Engineering &amp; Sales Desk:</span>
+              </span>
+              <span class="bulk-cta-info-item">
+                <a href="tel:+10000000000">+1 (000) 000-0000</a>
+                <span>(Mon–Sat 07:00–18:00)</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SHARED INDUSTRIAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+            <div class="brand-logo__mark" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="brand-logo__text">
+              <span class="brand-logo__name">FORMCRETE</span>
+              <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+            </div>
+          </a>
+          <p class="footer-brand__tagline">"Strength in Every Block. Quality in Every Build."</p>
+          <p class="footer-brand__desc">
+            Manufacturing and supplying concrete hollow blocks, solid blocks, cement bricks, and paver blocks for residential, commercial, and industrial construction projects.
+          </p>
+          <div class="footer-socials" aria-label="Social Media Links">
+            <a href="contact.html" aria-label="Connect via LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home</a></li>
+            <li><a href="home-2.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home 2</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> About</a></li>
+            <li><a href="products.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Products</a></li>
+            <li><a href="bulk-pricing.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Bulk Pricing</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Product Categories</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Hollow+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Hollow Blocks</a></li>
+            <li><a href="products.html?category=Solid+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Solid Blocks</a></li>
+            <li><a href="products.html?category=Cement+Bricks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Cement Bricks</a></li>
+            <li><a href="products.html?category=Paver+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Paver Blocks</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              <span>[Editable Address Placeholder] Plot 00, Industrial Manufacturing Estate, Sector 00</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+              <span>+1 (000) 000-0000 [Editable Phone]</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              <span>enquiries@formcrete.example [Editable Email]</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p style="color: var(--light-concrete-grey);">&copy; 2026 FORMCRETE. All Rights Reserved.</p>
+        <p style="color: var(--muted-grey);">Frontend Demonstration Website — Specifications &amp; Contact Details Editable.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">
+    <i class="bi bi-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Shared JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

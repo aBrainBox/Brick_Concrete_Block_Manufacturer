@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="4" fill="#ef751b"/>
+  <!-- Top Masonry Block (Dark Charcoal) -->
+  <rect x="4" y="4" width="24" height="10.5" rx="1.5" fill="#141d26"/>
+  <!-- Bottom Left Block (White) -->
+  <rect x="4" y="17.5" width="10.5" height="10.5" rx="1.5" fill="#ffffff"/>
+  <!-- Bottom Right Block (White) -->
+  <rect x="17.5" y="17.5" width="10.5" height="10.5" rx="1.5" fill="#ffffff"/>
+</svg>
+

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | FORMCRETE — Brick &amp; Concrete Block Manufacturer</title>
+  <meta name="description" content="Connect with FORMCRETE for concrete block product information, bulk supply enquiries, dealer partnerships, and project requirements.">
+  <!-- Google Fonts: Manrope & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Pre-paint Theme & RTL Init (Prevents FOUC) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('formcrete_theme');
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        var d = localStorage.getItem('formcrete_dir');
+        if (d === 'rtl') document.documentElement.setAttribute('dir', 'rtl');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" role="region" aria-label="Company Announcement and Direct Contact">
+    <div class="container announcement-bar__inner">
+      <div class="announcement-bar__tagline">
+        <i class="bi bi-bricks" aria-hidden="true"></i>
+        <span>Reliable Concrete Solutions for Every Build.</span>
+      </div>
+      <div class="announcement-bar__contacts">
+        <a href="tel:+10000000000" class="announcement-bar__item" title="Editable Phone Placeholder">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          <span>+1 (000) 000-0000</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <a href="mailto:enquiries@formcrete.example" class="announcement-bar__item" title="Editable Email Placeholder">
+          <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          <span>enquiries@formcrete.example</span>
+        </a>
+        <span class="announcement-bar__sep" aria-hidden="true">|</span>
+        <span class="announcement-bar__item" title="Editable Operating Location">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <span>Industrial Manufacturing Zone</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL HEADER & NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+        <div class="brand-logo__mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="brand-logo__text">
+          <span class="brand-logo__name">FORMCRETE</span>
+          <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="desktop-nav__list">
+          <li><a href="index.html" class="desktop-nav__link">Home</a></li>
+          <li><a href="home-2.html" class="desktop-nav__link">Home 2</a></li>
+          <li><a href="about.html" class="desktop-nav__link">About</a></li>
+          <li><a href="products.html" class="desktop-nav__link">Products</a></li>
+          <li><a href="bulk-pricing.html" class="desktop-nav__link">Bulk Pricing</a></li>
+          <li><a href="contact.html" class="desktop-nav__link is-active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- RTL Toggle Button (Right-Left Arrow Only) -->
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="rtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+
+        <!-- Theme Toggle Button (Light/Dark) -->
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+
+        <div class="header-cta">
+          <a href="bulk-pricing.html" class="btn btn--primary">
+            <span>Request a Quote</span>
+            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Hamburger Toggle Button -->
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation Drawer" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer__header">
+        <a href="index.html" class="brand-logo">
+          <div class="brand-logo__mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="brand-logo__text">
+            <span class="brand-logo__name">FORMCRETE</span>
+            <span class="brand-logo__sub">Concrete Manufacturing</span>
+          </div>
+        </a>
+        <button type="button" class="mobile-drawer__close" id="mobileDrawerClose" aria-label="Close navigation menu">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer Utilities (RTL & Theme) -->
+      <div class="mobile-drawer__util-bar">
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+        <ul class="mobile-drawer__list">
+          <li><a href="index.html" class="mobile-drawer__link"><span>Home</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="home-2.html" class="mobile-drawer__link"><span>Home 2</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="about.html" class="mobile-drawer__link"><span>About</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="products.html" class="mobile-drawer__link"><span>Products</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="bulk-pricing.html" class="mobile-drawer__link"><span>Bulk Pricing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+          <li><a href="contact.html" class="mobile-drawer__link is-active" aria-current="page"><span>Contact</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-drawer__footer">
+      <a href="bulk-pricing.html" class="btn btn--primary mobile-drawer__Footer-btn">
+        <span>Request a Quote</span>
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </a>
+      <div class="mobile-drawer__meta">
+        <span><i class="bi bi-telephone-fill" aria-hidden="true"></i> +1 (000) 000-0000 [Editable]</span>
+        <span><i class="bi bi-envelope-fill" aria-hidden="true"></i> enquiries@formcrete.example</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- SECTION 01 — CONTACT HERO -->
+    <section class="page-hero page-hero--contact" aria-labelledby="contact-hero-heading">
+      <div class="container page-hero__container">
+        <div class="page-hero__content reveal">
+          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+            <span class="current" aria-current="page">Contact</span>
+          </nav>
+          <div class="page-hero__eyebrow">
+            <span class="hero-home2__slashes" aria-hidden="true"><span></span><span></span></span>
+            <span>Manufacturing &amp; Supply Desk</span>
+          </div>
+          <h1 id="contact-hero-heading" class="page-hero__title">Let's Build a Stronger Connection.</h1>
+          <p class="page-hero__lead">
+            Connect directly with our manufacturing facility, engineering support, and regional dispatch desk for technical specifications, product pricing, and site delivery planning.
+          </p>
+          <div class="btn-group">
+            <a href="#general-enquiry-section" class="btn btn--primary">
+              <span>Send an Enquiry</span>
+              <i class="bi bi-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a href="bulk-pricing.html" class="btn btn--outline-light">
+              <span>Bulk Quotation Form</span>
+              <i class="bi bi-clipboard2-check" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — CONTACT INFORMATION -->
+    <section class="section section--white" aria-labelledby="contact-info-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Company Directory</span>
+            <h2 id="contact-info-heading">Direct Contact Information.</h2>
+          </div>
+          <p class="text-muted">
+            Editable placeholder contact details below can be updated with your live office, sales desk, and plant coordinates.
+          </p>
+        </div>
+
+        <div class="contact-directory-strip reveal">
+          <div class="contact-dir-item">
+            <div class="contact-dir-item__icon" aria-hidden="true"><i class="bi bi-building"></i></div>
+            <h3>Company Address</h3>
+            <p class="text-muted" style="font-size: 0.88rem;">
+              [Editable Address Placeholder]<br>
+              Suite 00, Industrial Corporate Park, Main Highway
+            </p>
+          </div>
+
+          <div class="contact-dir-item">
+            <div class="contact-dir-item__icon" aria-hidden="true"><i class="bi bi-telephone-fill"></i></div>
+            <h3>Phone Number</h3>
+            <p class="text-muted" style="font-size: 0.88rem;">
+              [Editable Phone Placeholder]<br>
+              Sales: +1 (000) 000-0000<br>
+              Dispatch: +1 (000) 000-0001
+            </p>
+          </div>
+
+          <div class="contact-dir-item">
+            <div class="contact-dir-item__icon" aria-hidden="true"><i class="bi bi-envelope-paper-fill"></i></div>
+            <h3>Email Address</h3>
+            <p class="text-muted" style="font-size: 0.88rem;">
+              [Editable Email Placeholder]<br>
+              enquiries@formcrete.example<br>
+              quotes@formcrete.example
+            </p>
+          </div>
+
+          <div class="contact-dir-item">
+            <div class="contact-dir-item__icon" aria-hidden="true"><i class="bi bi-clock-fill"></i></div>
+            <h3>Business Hours</h3>
+            <p class="text-muted" style="font-size: 0.88rem;">
+              [Editable Operating Hours]<br>
+              Mon – Sat: 08:00 AM – 06:00 PM<br>
+              Sunday: Closed
+            </p>
+          </div>
+
+          <div class="contact-dir-item">
+            <div class="contact-dir-item__icon" aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></div>
+            <h3>Factory Location</h3>
+            <p class="text-muted" style="font-size: 0.88rem;">
+              [Editable Factory Placeholder]<br>
+              Plot 00, Heavy Industrial Manufacturing Zone, Sector 00
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — GENERAL ENQUIRY FORM -->
+    <section class="section section--offwhite concrete-grid-bg" id="general-enquiry-section" aria-labelledby="general-enquiry-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Connect with Our Team</span>
+            <h2 id="general-enquiry-heading">General Enquiry Form.</h2>
+          </div>
+          <p class="text-muted">
+            Have a question about block dimensions, dealer partnerships, or project availability? Complete the form below.
+          </p>
+        </div>
+
+        <div class="industrial-form-shell reveal">
+          <div class="demo-disclaimer-banner" role="note">
+            <i class="bi bi-info-square-fill" aria-hidden="true"></i>
+            <div>
+              <strong>FRONTEND ENQUIRY DEMONSTRATION:</strong> This contact form validates fields client-side in Vanilla JavaScript. No backend database or email server is attached to this static frontend template.
+            </div>
+          </div>
+
+          <form id="contactEnquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contactFullName" class="form-label">01. Full Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="contactFullName"
+                  name="fullName"
+                  class="form-control"
+                  placeholder="Enter your full name"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactCompany" class="form-label">02. Company Name</label>
+                <input
+                  type="text"
+                  id="contactCompany"
+                  name="companyName"
+                  class="form-control"
+                  placeholder="Contractor, Builder, or Dealership Name (Optional)"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">03. Email Address <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  class="form-control"
+                  placeholder="name@company.example"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone" class="form-label">04. Phone Number <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="contactPhone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="+1 (000) 000-0000"
+                  required
+                >
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEnquiryType" class="form-label">05. Enquiry Type <span class="req">*</span></label>
+                <select id="contactEnquiryType" name="enquiryType" class="form-control" required>
+                  <option value="">Select Enquiry Type...</option>
+                  <option value="Product Information">Product Information</option>
+                  <option value="Bulk Pricing">Bulk Pricing</option>
+                  <option value="Dealer Enquiry">Dealer Enquiry</option>
+                  <option value="Project Enquiry">Project Enquiry</option>
+                  <option value="Other">Other</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactInterestedProduct" class="form-label">06. Interested Product</label>
+                <select id="contactInterestedProduct" name="interestedProduct" class="form-control">
+                  <option value="General / All Products">General / Multiple Products</option>
+                  <option value="Hollow Concrete Blocks">Hollow Concrete Blocks</option>
+                  <option value="Solid Concrete Blocks">Solid Concrete Blocks</option>
+                  <option value="Cement Bricks">Cement Bricks</option>
+                  <option value="Paver Blocks">Paver Blocks</option>
+                  <option value="Lightweight Concrete Blocks">Lightweight Concrete Blocks</option>
+                  <option value="Custom Concrete Blocks">Custom Concrete Blocks</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="contactMessage" class="form-label">07. Message / Project Details <span class="req">*</span></label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  class="form-control"
+                  placeholder="Describe your concrete block requirements, questions, or project timeline..."
+                  required
+                ></textarea>
+                <span class="field-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="btn-group" style="margin-top: 1.75rem;">
+              <button type="submit" class="btn btn--primary">
+                <span>Submit Enquiry (Demo)</span>
+                <i class="bi bi-send-check" aria-hidden="true"></i>
+              </button>
+              <button type="button" id="contactFormResetBtn" class="btn btn--outline-dark">
+                <span>Reset Form</span>
+                <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="form-feedback-panel" id="contactFormFeedback" role="status" aria-live="polite">
+              <h3><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Message Validated (Frontend Demonstration)</h3>
+              <p id="contactFeedbackSummary" style="margin-top: 0.35rem;"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — FACTORY LOCATION & INTERACTIVE GOOGLE MAP -->
+    <section class="section section--white" id="plant-location" aria-labelledby="factory-location-heading">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-split__left">
+            <span class="eyebrow">Plant Location &amp; Campus Map</span>
+            <h2 id="factory-location-heading">Visit Our Manufacturing Facility.</h2>
+          </div>
+          <span class="tech-tag tech-tag--orange"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Live Google Map</span>
+        </div>
+
+        <div class="contact-map-card reveal">
+          <!-- Left Column: Plant Coordinates & Fleet Access Details -->
+          <div class="contact-map-info">
+            <div>
+              <div class="contact-map-badge">
+                <i class="bi bi-pin-map-fill" aria-hidden="true"></i>
+                <span>12-Acre Manufacturing Campus</span>
+              </div>
+              
+              <h3>FormCrete Manufacturing Plant &amp; Storage Yard</h3>
+              <p class="text-muted" style="line-height: 1.6; margin-bottom: 1.5rem;">
+                Plot 00, Heavy Industrial Manufacturing Zone, Sector 00, Main Industrial Corridor. Located with direct arterial highway connectivity for multi-axle freight and flatbed crane trailers.
+              </p>
+
+              <div class="contact-map-details">
+                <div class="map-detail-item">
+                  <div class="map-detail-icon">
+                    <i class="bi bi-clock-history" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <strong>Plant &amp; Yard Dispatch Hours</strong>
+                    <span>Mon – Sat: 07:00 – 18:00 (Digital Weighbridge Operational)</span>
+                  </div>
+                </div>
+
+                <div class="map-detail-item">
+                  <div class="map-detail-icon">
+                    <i class="bi bi-truck" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <strong>Commercial Fleet &amp; Logistics Gate</strong>
+                    <span>Gate 02: Dedicated Heavy Vehicle Entry &amp; Crane Staging Yard</span>
+                  </div>
+                </div>
+
+                <div class="map-detail-item">
+                  <div class="map-detail-icon">
+                    <i class="bi bi-telephone" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <strong>Direct Dispatch Desk Hotline</strong>
+                    <span>+1 (000) 000-0000 • enquiries@formcrete.example</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-map-actions">
+              <a
+                href="https://maps.google.com/?q=Industrial+Manufacturing+Zone"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary"
+              >
+                <span>Open in Google Maps</span>
+                <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a href="bulk-pricing.html" class="btn btn--outline-dark">
+                <span>Plan Yard Dispatch</span>
+                <i class="bi bi-truck" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Google Map Embed Frame -->
+          <div class="contact-map-frame">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31103.58579730598!2d80.125!3d13.065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDAzJzU0LjAiTiA4MMKwMDcnMzAuMCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="100%"
+              height="100%"
+              style="border:0; min-height: 440px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="FormCrete Manufacturing Plant and Storage Yard Location Map"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SHARED INDUSTRIAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="FORMCRETE Home">
+            <div class="brand-logo__mark" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="brand-logo__text">
+              <span class="brand-logo__name">FORMCRETE</span>
+              <span class="brand-logo__sub">Concrete Block Manufacturing</span>
+            </div>
+          </a>
+          <p class="footer-brand__tagline">"Strength in Every Block. Quality in Every Build."</p>
+          <p class="footer-brand__desc">
+            Manufacturing and supplying concrete hollow blocks, solid blocks, cement bricks, and paver blocks for residential, commercial, and industrial construction projects.
+          </p>
+          <div class="footer-socials" aria-label="Social Media Links">
+            <a href="contact.html" aria-label="Connect via LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="contact.html" aria-label="Connect via Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home</a></li>
+            <li><a href="home-2.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Home 2</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> About</a></li>
+            <li><a href="products.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Products</a></li>
+            <li><a href="bulk-pricing.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Bulk Pricing</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right" aria-hidden="true"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Product Categories</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Hollow+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Hollow Blocks</a></li>
+            <li><a href="products.html?category=Solid+Concrete+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Solid Blocks</a></li>
+            <li><a href="products.html?category=Cement+Bricks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Cement Bricks</a></li>
+            <li><a href="products.html?category=Paver+Blocks"><i class="bi bi-chevron-right" aria-hidden="true"></i> Paver Blocks</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              <span>[Editable Address Placeholder] Plot 00, Industrial Manufacturing Estate, Sector 00</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+              <span>+1 (000) 000-0000 [Editable Phone]</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              <span>enquiries@formcrete.example [Editable Email]</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p style="color: var(--light-concrete-grey);">&copy; 2026 FORMCRETE. All Rights Reserved.</p>
+        <p style="color: var(--muted-grey);">Frontend Demonstration Website — Specifications &amp; Contact Details Editable.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">
+    <i class="bi bi-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Shared JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
