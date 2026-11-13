@@ -137,16 +137,6 @@
         </button>
       </div>
 
-      <!-- Mobile Drawer Utilities (RTL & Theme) -->
-      <div class="mobile-drawer__util-bar">
-        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
-          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
-        </button>
-        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
-          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
-          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
-        </button>
-      </div>
       <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
         <ul class="mobile-drawer__list">
           <li><a href="index.html" class="mobile-drawer__link"><span>Home</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
@@ -159,6 +149,16 @@
       </nav>
     </div>
     <div class="mobile-drawer__footer">
+      <!-- Mobile Drawer Utilities (RTL & Theme) -->
+      <div class="mobile-drawer__util-bar">
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+      </div>
       <a href="bulk-pricing.html" class="btn btn--primary mobile-drawer__Footer-btn">
         <span>Request a Quote</span>
         <i class="bi bi-arrow-right" aria-hidden="true"></i>
@@ -177,11 +177,7 @@
     <section class="page-hero page-hero--bulk" aria-labelledby="bulk-hero-heading">
       <div class="container page-hero__container">
         <div class="page-hero__content reveal">
-          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
-            <a href="index.html">Home</a>
-            <span class="sep" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
-            <span class="current" aria-current="page">Bulk Pricing</span>
-          </nav>
+          
           <div class="page-hero__eyebrow">
             <span class="hero-home2__slashes" aria-hidden="true"><span></span><span></span></span>
             <span>Project Supply &amp; Procurement</span>
@@ -470,7 +466,7 @@
 
             <div class="btn-group" style="margin-top: 1.75rem;">
               <button type="submit" class="btn btn--primary">
-                <span>Validate &amp; Preview Enquiry (Demo)</span>
+                <span>Validate &amp; Enquiry</span>
                 <i class="bi bi-check2-circle" aria-hidden="true"></i>
               </button>
               <button type="button" id="bulkFormResetBtn" class="btn btn--outline-dark">
@@ -556,12 +552,12 @@
     <!-- SECTION 05 — DELIVERY & PROJECT REQUIREMENTS -->
     <section class="section section--slate" aria-labelledby="logistics-heading">
       <div class="container">
-        <div class="section-header-split reveal" style="border-bottom-color: rgba(255,255,255,0.2);">
+        <div class="section-header-split reveal">
           <div class="section-header-split__left">
             <span class="eyebrow eyebrow--light">Site Coordination Checklist</span>
             <h2 id="logistics-heading">Delivery &amp; Project Requirements.</h2>
           </div>
-          <p style="color: var(--light-concrete-grey);">
+          <p style="color: var(--theme-text-sub);">
             Sharing accurate site logistics information helps coordinate smooth yard dispatch and unloading at your construction site.
           </p>
         </div>
@@ -773,10 +769,7 @@
                 <span>Explore Full Catalogue</span>
                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
               </a>
-              <a href="contact.html" class="btn btn--outline-light">
-                <i class="bi bi-telephone-inbound" aria-hidden="true"></i>
-                <span>Contact Commercial Desk</span>
-              </a>
+              
             </div>
           </div>
 
@@ -899,8 +892,7 @@
       </div>
 
       <div class="site-footer__bottom">
-        <p style="color: var(--light-concrete-grey);">&copy; 2026 FORMCRETE. All Rights Reserved.</p>
-        <p style="color: var(--muted-grey);">Frontend Demonstration Website — Specifications &amp; Contact Details Editable.</p>
+        <p>&copy; 2026 FORMCRETE. All Rights Reserved.</p>
       </div>
     </div>
   </footer>

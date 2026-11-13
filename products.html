@@ -137,16 +137,6 @@
         </button>
       </div>
 
-      <!-- Mobile Drawer Utilities (RTL & Theme) -->
-      <div class="mobile-drawer__util-bar">
-        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
-          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
-        </button>
-        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
-          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
-          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
-        </button>
-      </div>
       <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
         <ul class="mobile-drawer__list">
           <li><a href="index.html" class="mobile-drawer__link"><span>Home</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
@@ -159,6 +149,16 @@
       </nav>
     </div>
     <div class="mobile-drawer__footer">
+      <!-- Mobile Drawer Utilities (RTL & Theme) -->
+      <div class="mobile-drawer__util-bar">
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+      </div>
       <a href="bulk-pricing.html" class="btn btn--primary mobile-drawer__Footer-btn">
         <span>Request a Quote</span>
         <i class="bi bi-arrow-right" aria-hidden="true"></i>
@@ -177,11 +177,7 @@
     <section class="page-hero page-hero--products" aria-labelledby="products-hero-heading">
       <div class="container page-hero__container">
         <div class="page-hero__content reveal">
-          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
-            <a href="index.html">Home</a>
-            <span class="sep" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
-            <span class="current" aria-current="page">Products</span>
-          </nav>
+          
           <div class="page-hero__eyebrow">
             <span class="hero-home2__slashes" aria-hidden="true"><span></span><span></span></span>
             <span>Technical Product Catalogue</span>
@@ -332,7 +328,7 @@
 
             <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
               <div style="display: flex; align-items: center; gap: 0.5rem;">
-                <label for="filterSort" style="font-family: var(--font-heading); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: var(--slate-blue);">Sort By:</label>
+                <label for="filterSort" style="font-family: var(--font-heading); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: var(--theme-text-headings);">Sort By:</label>
                 <select id="filterSort" class="filter-select" style="width: auto; min-height: 38px; padding: 0.35rem 0.75rem;">
                   <option value="default">Category Order</option>
                   <option value="name-asc">Product Name (A – Z)</option>
@@ -739,26 +735,7 @@
       </div>
     </section>
 
-    <!-- SECTION 08 — PRODUCT ENQUIRY CTA -->
-    <section class="section section--slate" aria-labelledby="product-enquiry-heading">
-      <div class="container">
-        <div class="section-header-split reveal" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
-          <div class="section-header-split__left">
-            <span class="eyebrow eyebrow--light">Project-Specific Quotations</span>
-            <h2 id="product-enquiry-heading">Need a Specific Block Size or Type?</h2>
-            <p style="margin-top: 0.75rem; color: var(--light-concrete-grey);">
-              Share your product requirements and request a quotation.
-            </p>
-          </div>
-          <a href="bulk-pricing.html" class="btn btn--primary">
-            <span>Request Product Pricing</span>
-            <i class="bi bi-arrow-right" aria-hidden="true"></i>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 09 — FINAL CTA (SHOWCASE CARD) -->
+    <!-- SECTION 08 — FINAL CTA (SHOWCASE CARD) -->
     <section class="section bulk-cta-section concrete-grid-bg" aria-labelledby="products-final-cta">
       <div class="container">
         <div class="bulk-cta-card reveal">
@@ -804,10 +781,7 @@
                 <span>Request Bulk Pricing</span>
                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
               </a>
-              <a href="contact.html" class="btn btn--outline-light">
-                <i class="bi bi-envelope" aria-hidden="true"></i>
-                <span>Speak with an Engineer</span>
-              </a>
+             
             </div>
           </div>
           <!-- Right Column -->
@@ -850,6 +824,25 @@
               </span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 — PRODUCT ENQUIRY CTA -->
+    <section class="section section--slate" aria-labelledby="product-enquiry-heading">
+      <div class="container">
+        <div class="section-header-split reveal" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
+          <div class="section-header-split__left">
+            <span class="eyebrow eyebrow--light">Project-Specific Quotations</span>
+            <h2 id="product-enquiry-heading">Need a Specific Block Size or Type?</h2>
+            <p style="margin-top: 0.75rem; color: var(--theme-text-sub);">
+              Share your product requirements and request a quotation.
+            </p>
+          </div>
+          <a href="bulk-pricing.html" class="btn btn--primary">
+            <span>Request Product Pricing</span>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </a>
         </div>
       </div>
     </section>
@@ -925,8 +918,7 @@
       </div>
 
       <div class="site-footer__bottom">
-        <p style="color: var(--light-concrete-grey);">&copy; 2026 FORMCRETE. All Rights Reserved.</p>
-        <p style="color: var(--muted-grey);">Frontend Demonstration Website — Specifications &amp; Contact Details Editable.</p>
+        <p>&copy; 2026 FORMCRETE. All Rights Reserved.</p>
       </div>
     </div>
   </footer>

@@ -137,16 +137,6 @@
         </button>
       </div>
 
-      <!-- Mobile Drawer Utilities (RTL & Theme) -->
-      <div class="mobile-drawer__util-bar">
-        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
-          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
-        </button>
-        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
-          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
-          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
-        </button>
-      </div>
       <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
         <ul class="mobile-drawer__list">
           <li><a href="index.html" class="mobile-drawer__link"><span>Home</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
@@ -159,6 +149,16 @@
       </nav>
     </div>
     <div class="mobile-drawer__footer">
+      <!-- Mobile Drawer Utilities (RTL & Theme) -->
+      <div class="mobile-drawer__util-bar">
+        <button type="button" class="nav-util-btn rtl-toggle-btn" id="mobileRtlToggleBtn" aria-label="Switch text direction (RTL / LTR)" title="Switch text direction (RTL / LTR)">
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="nav-util-btn theme-toggle-btn" id="mobileThemeToggleBtn" aria-label="Toggle light/dark theme" title="Toggle color theme">
+          <i class="bi bi-sun-fill theme-icon--sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon--moon" aria-hidden="true"></i>
+        </button>
+      </div>
       <a href="bulk-pricing.html" class="btn btn--primary mobile-drawer__Footer-btn">
         <span>Request a Quote</span>
         <i class="bi bi-arrow-right" aria-hidden="true"></i>
@@ -177,11 +177,7 @@
     <section class="page-hero page-hero--contact" aria-labelledby="contact-hero-heading">
       <div class="container page-hero__container">
         <div class="page-hero__content reveal">
-          <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
-            <a href="index.html">Home</a>
-            <span class="sep" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
-            <span class="current" aria-current="page">Contact</span>
-          </nav>
+          
           <div class="page-hero__eyebrow">
             <span class="hero-home2__slashes" aria-hidden="true"><span></span><span></span></span>
             <span>Manufacturing &amp; Supply Desk</span>
@@ -264,6 +260,20 @@
               [Editable Factory Placeholder]<br>
               Plot 00, Heavy Industrial Manufacturing Zone, Sector 00
             </p>
+          </div>
+
+          <div class="contact-dir-item">
+            <div class="contact-dir-item__icon" aria-hidden="true"><i class="bi bi-share-fill"></i></div>
+            <h3>Social Media</h3>
+            <p class="text-muted" style="font-size: 0.88rem; margin-bottom: 0.5rem;">
+              Connect with our updates &amp; project dispatches
+            </p>
+            <div class="contact-socials" aria-label="Social Media Links">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Connect via LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Connect via Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Connect via Facebook" title="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Connect via YouTube" title="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            </div>
           </div>
         </div>
       </div>
@@ -564,8 +574,7 @@
       </div>
 
       <div class="site-footer__bottom">
-        <p style="color: var(--light-concrete-grey);">&copy; 2026 FORMCRETE. All Rights Reserved.</p>
-        <p style="color: var(--muted-grey);">Frontend Demonstration Website — Specifications &amp; Contact Details Editable.</p>
+        <p>&copy; 2026 FORMCRETE. All Rights Reserved.</p>
       </div>
     </div>
   </footer>
